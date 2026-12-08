@@ -1,0 +1,12 @@
+{
+  "version": "2.0.0",
+  "tasks": [{
+    "label": "Build presentation data",
+    "type": "process",
+    "command": "python3",
+    "args": ["${workspaceFolder}/analysis/build_presentation_data.py"],
+    "options": {"cwd": "${workspaceFolder}"},
+    "problemMatcher": [],
+    "group": {"kind": "build", "isDefault": true}
+  }]
+}

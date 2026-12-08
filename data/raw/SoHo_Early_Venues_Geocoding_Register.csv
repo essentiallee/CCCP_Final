@@ -1,0 +1,25 @@
+source_row,name_as_published,opening_year_as_published,type_as_published,address_explicit_in_table,historical_address_verified,latitude,longitude,coordinate_status,source,source_pdf_page,notes
+1,Richard Feigen Gallery,1965,Profit,,,,,pending,S,6 table 2,Historical address not supplied in table; verify using contemporary directory.
+2,Park Place Gallery,1965,Non-Profit,,,,,pending,S,6 table 2,Historical address not supplied in table; verify using contemporary directory.
+3,Filmmakers Cinematheque,1967,Non-Profit,,,,,pending,S,6 table 2,Historical address not supplied in table; verify using contemporary directory.
+4,Paula Cooper Gallery,1968,Profit,,,,,pending,S,6 table 2,Historical address not supplied in table; verify using contemporary directory.
+5,10 Down Town,1968,Non-Profit,,,,,pending,S,6 table 2,Historical address not supplied in table; verify using contemporary directory.
+6,O.K. Harris Gallery,1969,Profit,,,,,pending,S,6 table 2,Table says 1969; prose p6 says 1968. Resolve before mapping dates.
+7,Max Hutchinson Gallery,1969,Profit,,,,,pending,S,6 table 2,Historical address not supplied in table; verify using contemporary directory.
+8,98 Green Street,1969,Non-Profit,,,,,pending,S,6 table 2,Address-like name. Verify Green versus Greene spelling before geocoding.
+9,Reese Palley Gallery,1970,Profit,,,,,pending,S,6 table 2,Historical address not supplied in table; verify using contemporary directory.
+10,Sonraed Gallery,1970,,,,,,pending,S,6 table 2,Historical address not supplied in table; verify using contemporary directory. Verify source spelling and normalized identity.
+11,Flatsfixed Gallery,1970,,,,,,pending,S,6 table 2,Historical address not supplied in table; verify using contemporary directory. Verify source spelling and normalized identity.
+12,Prince Street Gallery,1970,Profit,,,,,pending,S,6 table 2,Historical address not supplied in table; verify using contemporary directory.
+13,Hundred Acres Gallery,1970,Profit,,,,,pending,S,6 table 2,Historical address not supplied in table; verify using contemporary directory.
+14,112 Greene Street,1970,Non-Profit,112 Greene Street,,,,pending,S,6 table 2,Historical address not supplied in table; verify using contemporary directory.
+15,Leo Castelli Gallery,1971,Profit,,,,,pending,S,6 table 2,Historical address not supplied in table; verify using contemporary directory.
+16,Sonnabend Gallery,1971,Profit,,,,,pending,S,6 table 2,Historical address not supplied in table; verify using contemporary directory.
+17,John Weber Gallery,1971,Profit,,,,,pending,S,6 table 2,Historical address not supplied in table; verify using contemporary directory.
+18,FOOD,1971,Non-Profit,,,,,pending,S,6 table 2,Table labels Non-Profit; do not infer legal nonprofit status. Confirm historical address and role.
+19,In Circle,,,,,,,pending,S,6 table 2,Historical address not supplied in table; verify using contemporary directory.
+20,Poster Originals LTD,,,,,,,pending,S,6 table 2,Historical address not supplied in table; verify using contemporary directory.
+21,Spectrum,,,,,,,pending,S,6 table 2,Historical address not supplied in table; verify using contemporary directory.
+22,Ward Nasse,,,,,,,pending,S,6 table 2,Historical address not supplied in table; verify using contemporary directory. Verify source spelling and normalized identity.
+23,55 Mercer Street,,,55 Mercer Street,,,,pending,S,6 table 2,Historical address not supplied in table; verify using contemporary directory.
+24,Paley & Lowe Inc.,,,,,,,pending,S,6 table 2,Historical address not supplied in table; verify using contemporary directory.

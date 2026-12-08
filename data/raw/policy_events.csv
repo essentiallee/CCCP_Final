@@ -1,0 +1,12 @@
+event_id,date,date_precision,title,policy_effect,source,source_pdf_page,qualification
+P01,1961-08,month,A.I.R. compromise,Limited artist residency in commercial buildings,P,14,Citywide precursor; distinct from 1971 SoHo legalization
+P02,1964-04,month,Article 7-B amendment,Expanded legal pathway for artist occupancy,P,15–16,Historical description; restrictive fire and mixed-use provisions remained
+P03,1969-07-16,day,Lindsay renounced LOMEX,Mayor announced abandonment of expressway,P,12,Do not equate mayoral announcement with verified formal demapping date
+P04,1970-06,month,Rent-control demand rejected,Affordability protection excluded from negotiations,P,18,Distinguish legal eligibility from long-term affordability
+P05,1971-01-20,day,CPC approved artist residency,Residential use of manufacturing lofts by artists approved,P,23,Separate from A.I.R. program and LOMEX cancellation
+P06,1971-01-28,day,Board of Estimate approved plan,City approval of SoHo artist residency,P,23,Legalization did not establish general rent protection
+P07,1971-07-06,day,Article 7-B amendment signed,State amendment relaxed codes and authorized certification,P,23,Verify original statutory text for detailed analysis
+P08,1973-08-16,day,LPC historic-district designation,Protected designated building exteriors,P,32,Architectural preservation is distinct from affordable tenure
+P09,1973-10-04,day,Historic designation confirmed,Board of Estimate confirmation,P,32,Original designation map needed for geometry
+P10,1975-12,month,J-51 conversion expansion,Expanded incentive for residential conversions,P,32–33,Not the original creation of J-51; limited early SoHo uptake
+P11,1977-09,month,Conversion regulations effective,Regulations described as taking effect,P,34,Separate policy announcement from implementation

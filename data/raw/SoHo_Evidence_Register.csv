@@ -1,0 +1,303 @@
+source,source_pdf_page,period,geography,metric,value_as_published,unit,spatial_status,qualification
+P,4–5,1962,City Club surveyed block,survey_blocks,1,blocks,aggregate; historical boundary required,Different footprint from Rapkin; not a time-series comparison
+P,4–5,1962,City Club surveyed block,survey_buildings,30,buildings,aggregate; historical boundary required,Different footprint from Rapkin; not a time-series comparison
+P,4–5,1962,City Club surveyed block,vacancy,15.4,percent,aggregate; historical boundary required,Different footprint from Rapkin; not a time-series comparison
+P,4–5,1962,City Club surveyed block,employment_density,<160,workers/acre,aggregate; historical boundary required,Different footprint from Rapkin; not a time-series comparison
+P,4–5,1962,City Club surveyed block,buildings_with_rent_at_most_1_dollar,24,buildings,aggregate; historical boundary required,Different footprint from Rapkin; not a time-series comparison
+P,5,1962,City Club surveyed block,rent_ceiling_for_24_buildings,1.00,USD/sq ft/year,aggregate; historical boundary required,At or below; nominal
+P,5–7,1963 report,Rapkin surveyed area,survey_blocks,12,blocks,aggregate; historical boundary required,Historic classifications and sample as reported; primary report needed
+P,5–7,1963 report,Rapkin surveyed area,survey_firms,650,firms,aggregate; historical boundary required,Historic classifications and sample as reported; primary report needed
+P,5–7,1963 report,Rapkin surveyed area,workers,12700,workers,aggregate; historical boundary required,Historic classifications and sample as reported; primary report needed
+P,5–7,1963 report,Rapkin surveyed area,employment_density,410,workers/acre,aggregate; historical boundary required,Historic classifications and sample as reported; primary report needed
+P,5–7,1963 report,Rapkin surveyed area,vacancy,5.7,percent,aggregate; historical boundary required,Historic classifications and sample as reported; primary report needed
+P,5–7,1963 report,Rapkin surveyed area,mean_rent,0.81,USD/sq ft/year,aggregate; historical boundary required,Historic classifications and sample as reported; primary report needed
+P,5–7,1963 report,Rapkin surveyed area,low_block_vacancy,<=3,percent in four blocks,aggregate; historical boundary required,Historic classifications and sample as reported; primary report needed
+P,5–7,1963 report,Rapkin surveyed area,high_block_vacancy,12,percent in two blocks,aggregate; historical boundary required,Historic classifications and sample as reported; primary report needed
+P,5–7,1963 report,Rapkin surveyed area,Puerto_Rican_workforce,40,percent approximate,aggregate; historical boundary required,Historic classifications and sample as reported; primary report needed
+P,5–7,1963 report,Rapkin surveyed area,African_American_workforce,20,percent approximate,aggregate; historical boundary required,Historic classifications and sample as reported; primary report needed
+P,5–7,1963 report,Rapkin surveyed area,other_workforce_groups,40,percent approximate,aggregate; historical boundary required,Historic classifications and sample as reported; primary report needed
+P,5–7,1963 report,Rapkin surveyed area,women_in_workforce,47,percent,aggregate; historical boundary required,Historic classifications and sample as reported; primary report needed
+P,5–7,1963 report,Rapkin surveyed area,manufacturing_establishments,64,percent,aggregate; historical boundary required,Historic classifications and sample as reported; primary report needed
+P,5–7,1963 report,Rapkin surveyed area,manufacturing_workers,81,percent,aggregate; historical boundary required,Historic classifications and sample as reported; primary report needed
+P,5–7,1963 report,Rapkin surveyed area,firms_under_25_workers,about two-thirds,share,aggregate; historical boundary required,Historic classifications and sample as reported; primary report needed
+P,6,1960–1970 forecast,New York City,projected_manufacturing_employment_decline,2,percent,aggregate; historical boundary required,"Contemporaneous forecast, not observed result"
+P,6,1963 discussion,New York City,loft_factory_space_committed_for_demolition,9000000,sq ft,aggregate; historical boundary required,Urban renewal commitments; not a SoHo total
+P,8–12,1960s proposal,LOMEX corridor,length,1.2,miles,corridor recoverable from historical plan,"Proposal/claim, not realized project"
+P,8–12,1960s proposal,LOMEX corridor,lanes,10,lanes,corridor recoverable from historical plan,"Proposal/claim, not realized project"
+P,8–12,1960s proposal,LOMEX corridor,families_at_risk,about 1200,families,corridor recoverable from historical plan,"Proposal/claim, not realized project"
+P,8–12,1960s proposal,LOMEX corridor,jobs_at_risk,6000–10000,jobs,corridor recoverable from historical plan,"Proposal/claim, not realized project"
+P,8–12,1960s proposal,LOMEX corridor,official_cost_estimate,150000000,USD,corridor recoverable from historical plan,"Proposal/claim, not realized project"
+P,8–12,1960s proposal,LOMEX corridor,counter_cost_estimate,500000000,USD,corridor recoverable from historical plan,"Proposal/claim, not realized project"
+P,8–12,1960s proposal,LOMEX corridor,proposed_federal_share,90,percent,corridor recoverable from historical plan,"Proposal/claim, not realized project"
+P,11,1968,SoHo,AAE_artist_colony,about 600,artists,aggregate; historical boundary required,Estimate
+P,11,1969-06-19,Whitney Museum,Whitney_opposition_meeting,about 250,participants,aggregate; historical boundary required,Historical venue address required
+P,13,1956–1963,New York City,loft_space_lost,7100000,sq ft,aggregate; historical boundary required,Citywide; not SoHo
+P,14,1960 enforcement,New York City,artists_evicted,at least 100,artists,aggregate; historical boundary required,Citywide; not SoHo
+P,14,winter 1960–1961,New York City,ATA_formation,about 500,artists,aggregate; historical boundary required,Association membership
+P,14,1961,New York City,AIR_occupancy_limit,2,artists/building,aggregate; historical boundary required,Rule described by author; not current guidance
+P,14,1963-06,New York City,AIR_approved,81,applications,aggregate; historical boundary required,Denominator 146
+P,14,1963-06,New York City,AIR_applications,146,applications,aggregate; historical boundary required,Not all artists applied
+P,15,1964-04-03,City Hall,City_Hall_protest,about 1000,artists,aggregate; historical boundary required,Protest estimate
+P,15,1964-04-03,New York City,solidarity_closures,more than 80,galleries,aggregate; historical boundary required,Not venue address list
+P,15,1964,New York City,campaign_recipients,2000,people,aggregate; historical boundary required,Political mobilization
+P,16–17,1970 opening,Westbeth,Westbeth_rental_units,383,units,aggregate; historical boundary required,Institutional comparison
+P,16–17,1968 approval,Westbeth,Westbeth_income_eligibility,6000–10000,USD/year,aggregate; historical boundary required,Historical rule described
+P,17,up to about 1968,SoHo,inspector_bribe_account,100,USD/floor,aggregate; historical boundary required,Quoted recollection; not average observed bribe
+P,19,circa 1970–1971,South Houston,businesses,1100,businesses,aggregate; historical boundary required,District universe differs from Rapkin sample
+P,19,1971,South Houston,industrial_warehouse_wholesale_workers,about 27000,workers,aggregate; historical boundary required,Do not compare directly with Rapkin 12-block count
+P,20,1970 advocacy,New York City,art_industry_economic_value_claim,100000000,USD,aggregate; historical boundary required,SAA justification; scope and period not fully specified
+P,20,1969 survey,SoHo,artists_in_small_vacated_buildings,86,percent,aggregate; historical boundary required,SAA survey; underlying data absent
+P,21,1970-05,SoHo,vacancy_eligibility_proposal,at least 6,months,aggregate; historical boundary required,Alternative to affidavit of voluntary departure
+P,21–22,1970-05,SoHo,open_studio_festival,about 100,artists,aggregate; historical boundary required,Festival lasted three days
+P,22–23,1970 agreement,SoHo,anticipated_eligible_lofts,about 1000,lofts,aggregate; historical boundary required,"Expected availability, not realized count"
+P,23,1971,SoHo,newly_legal_residents,2000,residents,aggregate; historical boundary required,Includes families
+P,23,1971,SoHo,newly_legal_artists,about 600,artists,aggregate; historical boundary required,Artist count distinct from residents
+P,24,1960,SoHo,building_price_example,30000,USD,aggregate; historical boundary required,"Example, not median"
+P,24,1970,SoHo,building_price_example,150000,USD,aggregate; historical boundary required,"Example, not median"
+P,24,1960–1970,SoHo,rent_growth_description,doubled and tripled,qualitative multiple,aggregate; historical boundary required,Not a numerical index
+P,24,1971,SoHo,2500_sqft_loft_monthly_rent_start,150,USD/month,aggregate; historical boundary required,Example within year
+P,24,1971,SoHo,2500_sqft_loft_monthly_rent_end,300,USD/month,aggregate; historical boundary required,Example within year
+P,25,1971,SoHo,certification_committee,20,members,aggregate; historical boundary required,"10 artists, including five SoHo residents; 10 institutional representatives"
+P,25,spring 1971,SoHo,certified_artists,107,artists,aggregate; historical boundary required,Denominator 700 artists
+P,25,spring 1971,SoHo,artists_certification_denominator,700,artists,aggregate; historical boundary required,Not same denominator as 1972 residents
+P,25,1972-06,SoHo,certified_residents,344,residents,aggregate; historical boundary required,Denominator 2000 residents
+P,25,1972-06,SoHo,certification_resident_denominator,2000,residents,aggregate; historical boundary required,Not same denominator as 1971 artists
+P,25–26,1974-11,SoHo,artists_and_family_share,about 80,percent of residents,aggregate; historical boundary required,Different unit from 1977 households
+P,36,1977,SoHo,artist_household_share,60,percent of households,aggregate; historical boundary required,Not interchangeable with 1974 resident share
+P,27,1969,West Broadway,3600_sqft_unimproved_coop_price,<10000,USD,aggregate; historical boundary required,No exact address
+P,27,1974,West Broadway,3600_sqft_unimproved_coop_price,25000–45000,USD,aggregate; historical boundary required,No exact address
+P,27,1974,West Broadway,monthly_maintenance,250–500,USD/month,aggregate; historical boundary required,Example range
+P,27,early 1970s comparison,SoHo,improved_space_price_start,28000,USD,aggregate; historical boundary required,Exact initial date unspecified
+P,27,by 1974 discussion,SoHo,improved_space_price_end,>100000,USD,aggregate; historical boundary required,"Example, not median"
+P,27,1970,SoHo,2000_sqft_loft_rent,<200,USD/month,aggregate; historical boundary required,Example
+P,27,1973,SoHo,2000_sqft_loft_rent,500,USD/month,aggregate; historical boundary required,Example
+P,27,1970,West Broadway,building_transaction_price,150000,USD,aggregate; historical boundary required,Exact address missing
+P,27,1974,West Broadway,building_asking_price,450000,USD,aggregate; historical boundary required,"Asking price, not confirmed sale"
+P,27,circa 1970–1971,420 West Broadway,gallery_warehouse_remodeling,almost 500000,USD,aggregate; historical boundary required,Collective investment; precise date needs verification
+P,28,early 1970s discussion,SoHo,dealer_artist_commission_account,50,percent to artist,aggregate; historical boundary required,Some cases; not a universal rate
+P,28,1978,SoHo,private_galleries,68,galleries,aggregate; historical boundary required,Distinct from cooperative galleries
+P,28,1978,SoHo,cooperative_galleries,17,galleries,aggregate; historical boundary required,Distinct organizational category
+P,28,1978,SoHo,shops,65,shops,aggregate; historical boundary required,Historical directory needed for addresses
+P,28,1978,SoHo,restaurants,26,restaurants,aggregate; historical boundary required,Historical directory needed for addresses
+P,29,1976-01,New York City,Weekly_News_newsstands,about 400,newsstands,aggregate; historical boundary required,"Distribution reach, not mapped locations"
+P,29,1976-01,New York City,Weekly_News_circulation,about 28000,copies,aggregate; historical boundary required,Not unique readers
+P,30,1972 proposal,West Broadway,sports_center_cost,11000000,USD,aggregate; historical boundary required,Unbuilt; exact site required
+P,30,1972 proposal,West Broadway,sports_center_height,21,stories,aggregate; historical boundary required,Unbuilt
+P,31,1972 proposal,West Broadway,sports_center_free_time_promise,100000,USD worth,aggregate; historical boundary required,Developer promise
+P,31–32,1973,SoHo historic district,historic_district,26,blocks,aggregate; historical boundary required,Distinct from 43-block district
+P,31–32,1973 description,SoHo historic district,cast_iron_buildings_discussed,139,buildings,aggregate; historical boundary required,Not all district buildings; mostly built 1860–1890
+P,32,1970,SoHo,initial_landmark_proposal,20,blocks,aggregate; historical boundary required,Proposal expanded later
+P,33,1976-01,New York City,citywide_loft_vacancy,25,percent,aggregate; historical boundary required,Not SoHo vacancy
+P,33,1975 expansion,New York City,J51_investment_recovery,60,percent,aggregate; historical boundary required,Author description of historical incentive
+P,33,1975 expansion,New York City,J51_tax_period,at least 9,years,aggregate; historical boundary required,Major rehabilitation could avoid taxes for nine years per P
+P,33–34,1977,SoHo,industrial_buildings,555,buildings,aggregate; historical boundary required,43-block district
+P,33–34,1977,SoHo,residentially_converted,178,buildings,aggregate; historical boundary required,32.1 percent; not all legal or subsidized
+P,33–34,1977,SoHo,residentially_converted_share,32.1,percent,aggregate; historical boundary required,178/555
+P,33–34,1977,SoHo,legal_conversions,13,buildings,aggregate; historical boundary required,Subset of 178
+P,33–34,1977,SoHo,J51_beneficiaries,6,buildings,aggregate; historical boundary required,Not all conversions subsidized
+P,14,1961-08,SoHo / NYC,A.I.R. compromise,event,historical milestone,historical policy boundary or event site required,Not a causal coefficient
+P,15–16,1964-04,SoHo / NYC,Article 7-B amendment,event,historical milestone,historical policy boundary or event site required,Not a causal coefficient
+P,17,1968,SoHo / NYC,SoHo Artists Association formed,event,historical milestone,historical policy boundary or event site required,Not a causal coefficient
+P,12,1969-07-16,SoHo / NYC,Lindsay renounced LOMEX,event,historical milestone,historical policy boundary or event site required,Not a causal coefficient
+P,18,1970-06,SoHo / NYC,Rent-control request rejected during negotiations,event,historical milestone,historical policy boundary or event site required,Not a causal coefficient
+P,23,1971-01-20,SoHo / NYC,CPC approved artist residency,event,historical milestone,historical policy boundary or event site required,Not a causal coefficient
+P,23,1971-01-28,SoHo / NYC,Board of Estimate approved plan,event,historical milestone,historical policy boundary or event site required,Not a causal coefficient
+P,23,1971-07-06,SoHo / NYC,Governor signed Article 7-B amendment,event,historical milestone,historical policy boundary or event site required,Not a causal coefficient
+P,31,1972-11-14,SoHo / NYC,Sports-center variance approved,event,historical milestone,historical policy boundary or event site required,Not a causal coefficient
+P,31,1973-06,SoHo / NYC,Sports-center proposal withdrawn,event,historical milestone,historical policy boundary or event site required,Not a causal coefficient
+P,32,1973-08-16,SoHo / NYC,LPC historic designation,event,historical milestone,historical policy boundary or event site required,Not a causal coefficient
+P,32,1973-10-04,SoHo / NYC,Board of Estimate confirmed designation,event,historical milestone,historical policy boundary or event site required,Not a causal coefficient
+P,32–33,1975-12,SoHo / NYC,J-51 conversion expansion signed,event,historical milestone,historical policy boundary or event site required,Not a causal coefficient
+P,34,1977-09,SoHo / NYC,Conversion regulations took effect,event,historical milestone,historical policy boundary or event site required,Not a causal coefficient
+S,5 table 1,1983 survey,SoHo,arrival_cohort_1983_Artists,5,percent,aggregate; historical boundary required,"Years in residence: 1 or less; total column sums to 110; dash unspecified; surviving residents, not departures"
+S,5 table 1,1983 survey,SoHo,arrival_cohort_1983_Others,16,percent,aggregate; historical boundary required,"Years in residence: 1 or less; total column sums to 110; dash unspecified; surviving residents, not departures"
+S,5 table 1,1983 survey,SoHo,arrival_cohort_1983_Total,9,percent,aggregate; historical boundary required,"Years in residence: 1 or less; total column sums to 110; dash unspecified; surviving residents, not departures"
+S,5 table 1,1983 survey,SoHo,arrival_cohort_1982_Artists,13,percent,aggregate; historical boundary required,"Years in residence: 2; total column sums to 110; dash unspecified; surviving residents, not departures"
+S,5 table 1,1983 survey,SoHo,arrival_cohort_1982_Others,11,percent,aggregate; historical boundary required,"Years in residence: 2; total column sums to 110; dash unspecified; surviving residents, not departures"
+S,5 table 1,1983 survey,SoHo,arrival_cohort_1982_Total,12,percent,aggregate; historical boundary required,"Years in residence: 2; total column sums to 110; dash unspecified; surviving residents, not departures"
+S,5 table 1,1983 survey,SoHo,arrival_cohort_1981_Artists,14,percent,aggregate; historical boundary required,"Years in residence: 3; total column sums to 110; dash unspecified; surviving residents, not departures"
+S,5 table 1,1983 survey,SoHo,arrival_cohort_1981_Others,20,percent,aggregate; historical boundary required,"Years in residence: 3; total column sums to 110; dash unspecified; surviving residents, not departures"
+S,5 table 1,1983 survey,SoHo,arrival_cohort_1981_Total,16,percent,aggregate; historical boundary required,"Years in residence: 3; total column sums to 110; dash unspecified; surviving residents, not departures"
+S,5 table 1,1983 survey,SoHo,arrival_cohort_1980_Artists,8,percent,aggregate; historical boundary required,"Years in residence: 4; total column sums to 110; dash unspecified; surviving residents, not departures"
+S,5 table 1,1983 survey,SoHo,arrival_cohort_1980_Others,7,percent,aggregate; historical boundary required,"Years in residence: 4; total column sums to 110; dash unspecified; surviving residents, not departures"
+S,5 table 1,1983 survey,SoHo,arrival_cohort_1980_Total,8,percent,aggregate; historical boundary required,"Years in residence: 4; total column sums to 110; dash unspecified; surviving residents, not departures"
+S,5 table 1,1983 survey,SoHo,arrival_cohort_1979_Artists,10,percent,aggregate; historical boundary required,"Years in residence: 5; total column sums to 110; dash unspecified; surviving residents, not departures"
+S,5 table 1,1983 survey,SoHo,arrival_cohort_1979_Others,8,percent,aggregate; historical boundary required,"Years in residence: 5; total column sums to 110; dash unspecified; surviving residents, not departures"
+S,5 table 1,1983 survey,SoHo,arrival_cohort_1979_Total,9,percent,aggregate; historical boundary required,"Years in residence: 5; total column sums to 110; dash unspecified; surviving residents, not departures"
+S,5 table 1,1983 survey,SoHo,arrival_cohort_1978–74_Artists,26,percent,aggregate; historical boundary required,"Years in residence: 6–10; total column sums to 110; dash unspecified; surviving residents, not departures"
+S,5 table 1,1983 survey,SoHo,arrival_cohort_1978–74_Others,20,percent,aggregate; historical boundary required,"Years in residence: 6–10; total column sums to 110; dash unspecified; surviving residents, not departures"
+S,5 table 1,1983 survey,SoHo,arrival_cohort_1978–74_Total,25,percent,aggregate; historical boundary required,"Years in residence: 6–10; total column sums to 110; dash unspecified; surviving residents, not departures"
+S,5 table 1,1983 survey,SoHo,arrival_cohort_1973–69_Artists,20,percent,aggregate; historical boundary required,"Years in residence: 11–15; total column sums to 110; dash unspecified; surviving residents, not departures"
+S,5 table 1,1983 survey,SoHo,arrival_cohort_1973–69_Others,14,percent,aggregate; historical boundary required,"Years in residence: 11–15; total column sums to 110; dash unspecified; surviving residents, not departures"
+S,5 table 1,1983 survey,SoHo,arrival_cohort_1973–69_Total,28,percent,aggregate; historical boundary required,"Years in residence: 11–15; total column sums to 110; dash unspecified; surviving residents, not departures"
+S,5 table 1,1983 survey,SoHo,arrival_cohort_1968–63_Artists,2,percent,aggregate; historical boundary required,"Years in residence: 16–20; total column sums to 110; dash unspecified; surviving residents, not departures"
+S,5 table 1,1983 survey,SoHo,arrival_cohort_1968–63_Others,—,percent,aggregate; historical boundary required,"Years in residence: 16–20; total column sums to 110; dash unspecified; surviving residents, not departures"
+S,5 table 1,1983 survey,SoHo,arrival_cohort_1968–63_Total,1,percent,aggregate; historical boundary required,"Years in residence: 16–20; total column sums to 110; dash unspecified; surviving residents, not departures"
+S,5 table 1,1983 survey,SoHo,arrival_cohort_Pre-1963_Artists,2,percent,aggregate; historical boundary required,"Years in residence: over 21; total column sums to 110; dash unspecified; surviving residents, not departures"
+S,5 table 1,1983 survey,SoHo,arrival_cohort_Pre-1963_Others,4,percent,aggregate; historical boundary required,"Years in residence: over 21; total column sums to 110; dash unspecified; surviving residents, not departures"
+S,5 table 1,1983 survey,SoHo,arrival_cohort_Pre-1963_Total,2,percent,aggregate; historical boundary required,"Years in residence: over 21; total column sums to 110; dash unspecified; surviving residents, not departures"
+S,5 table 1,1983,SoHo,sample_Artists,129,count,aggregate; historical boundary required,"Cites CPC LOFTS: Balancing the Equities, p. 37; verify original"
+S,5 table 1,1983,SoHo,sample_Others,73,count,aggregate; historical boundary required,"Cites CPC LOFTS: Balancing the Equities, p. 37; verify original"
+S,5 table 1,1983,SoHo,sample_Total,202,count,aggregate; historical boundary required,"Cites CPC LOFTS: Balancing the Equities, p. 37; verify original"
+S,5 table 1,1983,SoHo,responses_Artists,124,count,aggregate; historical boundary required,"Cites CPC LOFTS: Balancing the Equities, p. 37; verify original"
+S,5 table 1,1983,SoHo,responses_Others,62,count,aggregate; historical boundary required,"Cites CPC LOFTS: Balancing the Equities, p. 37; verify original"
+S,5 table 1,1983,SoHo,responses_Total,186,count,aggregate; historical boundary required,"Cites CPC LOFTS: Balancing the Equities, p. 37; verify original"
+S,5 table 1,1983,SoHo,estimated_loft_units_Artists,2370,count,aggregate; historical boundary required,"Cites CPC LOFTS: Balancing the Equities, p. 37; verify original"
+S,5 table 1,1983,SoHo,estimated_loft_units_Others,1330,count,aggregate; historical boundary required,"Cites CPC LOFTS: Balancing the Equities, p. 37; verify original"
+S,5 table 1,1983,SoHo,estimated_loft_units_Total,3700,count,aggregate; historical boundary required,"Cites CPC LOFTS: Balancing the Equities, p. 37; verify original"
+S,6 table 2,1965–1971,SoHo,venue_rows,24,venues,aggregate; historical boundary required,Prose says 25; table enumerates 24
+S,8 figures 1–2,1950s onward / 1940 onward,USA / New York City,artist_counts_and_venue_openings,not extracted,figure series,aggregate; historical boundary required,Exact chart values unavailable in text; digitize original figures or recover underlying data
+M,8 table 1,1990,SoHo,gallery_count,275,galleries,aggregate; historical boundary required,ZIP-code groupings; SoHo includes part of TriBeCa; cannot identify individual movers
+M,8 table 1,1995,SoHo,gallery_count,286,galleries,aggregate; historical boundary required,ZIP-code groupings; SoHo includes part of TriBeCa; cannot identify individual movers
+M,8 table 1,2000,SoHo,gallery_count,192,galleries,aggregate; historical boundary required,ZIP-code groupings; SoHo includes part of TriBeCa; cannot identify individual movers
+M,8 table 1,2005,SoHo,gallery_count,133,galleries,aggregate; historical boundary required,ZIP-code groupings; SoHo includes part of TriBeCa; cannot identify individual movers
+M,8 table 1,2007,SoHo,gallery_count,104,galleries,aggregate; historical boundary required,ZIP-code groupings; SoHo includes part of TriBeCa; cannot identify individual movers
+M,8 table 1,1990,Chelsea,gallery_count,16,galleries,aggregate; historical boundary required,ZIP-code groupings; SoHo includes part of TriBeCa; cannot identify individual movers
+M,8 table 1,1995,Chelsea,gallery_count,12,galleries,aggregate; historical boundary required,ZIP-code groupings; SoHo includes part of TriBeCa; cannot identify individual movers
+M,8 table 1,2000,Chelsea,gallery_count,144,galleries,aggregate; historical boundary required,ZIP-code groupings; SoHo includes part of TriBeCa; cannot identify individual movers
+M,8 table 1,2005,Chelsea,gallery_count,257,galleries,aggregate; historical boundary required,ZIP-code groupings; SoHo includes part of TriBeCa; cannot identify individual movers
+M,8 table 1,2007,Chelsea,gallery_count,303,galleries,aggregate; historical boundary required,ZIP-code groupings; SoHo includes part of TriBeCa; cannot identify individual movers
+M,8 table 1,1990,West Village,gallery_count,5,galleries,aggregate; historical boundary required,ZIP-code groupings; SoHo includes part of TriBeCa; cannot identify individual movers
+M,8 table 1,1995,West Village,gallery_count,10,galleries,aggregate; historical boundary required,ZIP-code groupings; SoHo includes part of TriBeCa; cannot identify individual movers
+M,8 table 1,2000,West Village,gallery_count,23,galleries,aggregate; historical boundary required,ZIP-code groupings; SoHo includes part of TriBeCa; cannot identify individual movers
+M,8 table 1,2005,West Village,gallery_count,17,galleries,aggregate; historical boundary required,ZIP-code groupings; SoHo includes part of TriBeCa; cannot identify individual movers
+M,8 table 1,2007,West Village,gallery_count,18,galleries,aggregate; historical boundary required,ZIP-code groupings; SoHo includes part of TriBeCa; cannot identify individual movers
+M,8 table 1,1990,Combined,gallery_count,296,galleries,aggregate; historical boundary required,ZIP-code groupings; SoHo includes part of TriBeCa; cannot identify individual movers
+M,8 table 1,1995,Combined,gallery_count,308,galleries,aggregate; historical boundary required,ZIP-code groupings; SoHo includes part of TriBeCa; cannot identify individual movers
+M,8 table 1,2000,Combined,gallery_count,359,galleries,aggregate; historical boundary required,ZIP-code groupings; SoHo includes part of TriBeCa; cannot identify individual movers
+M,8 table 1,2005,Combined,gallery_count,407,galleries,aggregate; historical boundary required,ZIP-code groupings; SoHo includes part of TriBeCa; cannot identify individual movers
+M,8 table 1,2007,Combined,gallery_count,425,galleries,aggregate; historical boundary required,ZIP-code groupings; SoHo includes part of TriBeCa; cannot identify individual movers
+M,10 table 2,1990,SoHo,ground_rent,75,USD/sq ft/year,aggregate; historical boundary required,Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published
+M,10 table 2,1990,Chelsea,ground_rent,,USD/sq ft/year,aggregate; historical boundary required,Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published
+M,10 table 2,1990,Auction proxy,mean_art_sale,30944,USD/work,aggregate; historical boundary required,Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published
+M,10 table 2,1990,Auction proxy,median_art_sale,12100,USD/work,aggregate; historical boundary required,Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published
+M,10 table 2,1990,SoHo,ground_mean_affordability,4.1,published ratio,aggregate; historical boundary required,Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published
+M,10 table 2,1990,SoHo,ground_median_affordability,1.6,published ratio,aggregate; historical boundary required,Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published
+M,10 table 2,1990,Chelsea,ground_mean_affordability,,published ratio,aggregate; historical boundary required,Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published
+M,10 table 2,1990,Chelsea,ground_median_affordability,,published ratio,aggregate; historical boundary required,Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published
+M,10 table 2,1995,SoHo,ground_rent,77,USD/sq ft/year,aggregate; historical boundary required,Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published
+M,10 table 2,1995,Chelsea,ground_rent,12,USD/sq ft/year,aggregate; historical boundary required,Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published
+M,10 table 2,1995,Auction proxy,mean_art_sale,11259,USD/work,aggregate; historical boundary required,Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published
+M,10 table 2,1995,Auction proxy,median_art_sale,7475,USD/work,aggregate; historical boundary required,Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published
+M,10 table 2,1995,SoHo,ground_mean_affordability,1.5,published ratio,aggregate; historical boundary required,Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published
+M,10 table 2,1995,SoHo,ground_median_affordability,1.0,published ratio,aggregate; historical boundary required,Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published
+M,10 table 2,1995,Chelsea,ground_mean_affordability,9.4,published ratio,aggregate; historical boundary required,Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published
+M,10 table 2,1995,Chelsea,ground_median_affordability,6.2,published ratio,aggregate; historical boundary required,Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published
+M,10 table 2,2000,SoHo,ground_rent,129,USD/sq ft/year,aggregate; historical boundary required,Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published
+M,10 table 2,2000,Chelsea,ground_rent,40,USD/sq ft/year,aggregate; historical boundary required,Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published
+M,10 table 2,2000,Auction proxy,mean_art_sale,34621,USD/work,aggregate; historical boundary required,Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published
+M,10 table 2,2000,Auction proxy,median_art_sale,16450,USD/work,aggregate; historical boundary required,Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published
+M,10 table 2,2000,SoHo,ground_mean_affordability,2.7,published ratio,aggregate; historical boundary required,Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published
+M,10 table 2,2000,SoHo,ground_median_affordability,1.3,published ratio,aggregate; historical boundary required,Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published
+M,10 table 2,2000,Chelsea,ground_mean_affordability,8.8,published ratio,aggregate; historical boundary required,Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published
+M,10 table 2,2000,Chelsea,ground_median_affordability,4.2,published ratio,aggregate; historical boundary required,Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published
+M,10 table 2,2005,SoHo,ground_rent,224,USD/sq ft/year,aggregate; historical boundary required,Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published
+M,10 table 2,2005,Chelsea,ground_rent,52,USD/sq ft/year,aggregate; historical boundary required,Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published
+M,10 table 2,2005,Auction proxy,mean_art_sale,68900,USD/work,aggregate; historical boundary required,Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published
+M,10 table 2,2005,Auction proxy,median_art_sale,20400,USD/work,aggregate; historical boundary required,Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published
+M,10 table 2,2005,SoHo,ground_mean_affordability,3.1,published ratio,aggregate; historical boundary required,Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published
+M,10 table 2,2005,SoHo,ground_median_affordability,0.9,published ratio,aggregate; historical boundary required,Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published
+M,10 table 2,2005,Chelsea,ground_mean_affordability,13.3,published ratio,aggregate; historical boundary required,Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published
+M,10 table 2,2005,Chelsea,ground_median_affordability,3.9,published ratio,aggregate; historical boundary required,Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published
+M,10 table 2,2007,SoHo,ground_rent,501,USD/sq ft/year,aggregate; historical boundary required,Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published
+M,10 table 2,2007,Chelsea,ground_rent,82,USD/sq ft/year,aggregate; historical boundary required,Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published
+M,10 table 2,2007,Auction proxy,mean_art_sale,111903,USD/work,aggregate; historical boundary required,Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published
+M,10 table 2,2007,Auction proxy,median_art_sale,27000,USD/work,aggregate; historical boundary required,Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published
+M,10 table 2,2007,SoHo,ground_mean_affordability,2.2,published ratio,aggregate; historical boundary required,Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published
+M,10 table 2,2007,SoHo,ground_median_affordability,0.5,published ratio,aggregate; historical boundary required,Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published
+M,10 table 2,2007,Chelsea,ground_mean_affordability,13.7,published ratio,aggregate; historical boundary required,Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published
+M,10 table 2,2007,Chelsea,ground_median_affordability,3.3,published ratio,aggregate; historical boundary required,Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published
+M,11 table 3,1995,SoHo,upper_rent,16,USD/sq ft/year,aggregate; historical boundary required,SoHo uses office proxy; rounded tables and appendix differ; retain as published
+M,11 table 3,1995,Chelsea,upper_rent,7,USD/sq ft/year,aggregate; historical boundary required,SoHo uses office proxy; rounded tables and appendix differ; retain as published
+M,11 table 3,1995,SoHo,upper_mean_affordability,7.0,published ratio,aggregate; historical boundary required,SoHo uses office proxy; rounded tables and appendix differ; retain as published
+M,11 table 3,1995,SoHo,upper_median_affordability,4.7,published ratio,aggregate; historical boundary required,SoHo uses office proxy; rounded tables and appendix differ; retain as published
+M,11 table 3,1995,Chelsea,upper_mean_affordability,15.4,published ratio,aggregate; historical boundary required,SoHo uses office proxy; rounded tables and appendix differ; retain as published
+M,11 table 3,1995,Chelsea,upper_median_affordability,10.2,published ratio,aggregate; historical boundary required,SoHo uses office proxy; rounded tables and appendix differ; retain as published
+M,11 table 3,2000,SoHo,upper_rent,47,USD/sq ft/year,aggregate; historical boundary required,SoHo uses office proxy; rounded tables and appendix differ; retain as published
+M,11 table 3,2000,Chelsea,upper_rent,27,USD/sq ft/year,aggregate; historical boundary required,SoHo uses office proxy; rounded tables and appendix differ; retain as published
+M,11 table 3,2000,SoHo,upper_mean_affordability,7.3,published ratio,aggregate; historical boundary required,SoHo uses office proxy; rounded tables and appendix differ; retain as published
+M,11 table 3,2000,SoHo,upper_median_affordability,3.5,published ratio,aggregate; historical boundary required,SoHo uses office proxy; rounded tables and appendix differ; retain as published
+M,11 table 3,2000,Chelsea,upper_mean_affordability,12.8,published ratio,aggregate; historical boundary required,SoHo uses office proxy; rounded tables and appendix differ; retain as published
+M,11 table 3,2000,Chelsea,upper_median_affordability,6.1,published ratio,aggregate; historical boundary required,SoHo uses office proxy; rounded tables and appendix differ; retain as published
+M,11 table 3,2005,SoHo,upper_rent,34,USD/sq ft/year,aggregate; historical boundary required,SoHo uses office proxy; rounded tables and appendix differ; retain as published
+M,11 table 3,2005,Chelsea,upper_rent,36,USD/sq ft/year,aggregate; historical boundary required,SoHo uses office proxy; rounded tables and appendix differ; retain as published
+M,11 table 3,2005,SoHo,upper_mean_affordability,20.5,published ratio,aggregate; historical boundary required,SoHo uses office proxy; rounded tables and appendix differ; retain as published
+M,11 table 3,2005,SoHo,upper_median_affordability,6.1,published ratio,aggregate; historical boundary required,SoHo uses office proxy; rounded tables and appendix differ; retain as published
+M,11 table 3,2005,Chelsea,upper_mean_affordability,18.9,published ratio,aggregate; historical boundary required,SoHo uses office proxy; rounded tables and appendix differ; retain as published
+M,11 table 3,2005,Chelsea,upper_median_affordability,5.6,published ratio,aggregate; historical boundary required,SoHo uses office proxy; rounded tables and appendix differ; retain as published
+M,11 table 3,2007,SoHo,upper_rent,57,USD/sq ft/year,aggregate; historical boundary required,SoHo uses office proxy; rounded tables and appendix differ; retain as published
+M,11 table 3,2007,Chelsea,upper_rent,46,USD/sq ft/year,aggregate; historical boundary required,SoHo uses office proxy; rounded tables and appendix differ; retain as published
+M,11 table 3,2007,SoHo,upper_mean_affordability,19.5,published ratio,aggregate; historical boundary required,SoHo uses office proxy; rounded tables and appendix differ; retain as published
+M,11 table 3,2007,SoHo,upper_median_affordability,4.7,published ratio,aggregate; historical boundary required,SoHo uses office proxy; rounded tables and appendix differ; retain as published
+M,11 table 3,2007,Chelsea,upper_mean_affordability,24.3,published ratio,aggregate; historical boundary required,SoHo uses office proxy; rounded tables and appendix differ; retain as published
+M,11 table 3,2007,Chelsea,upper_median_affordability,5.9,published ratio,aggregate; historical boundary required,SoHo uses office proxy; rounded tables and appendix differ; retain as published
+M,24 appendix table 1,1990,SoHo,appendix_Retail_rent,75,USD/sq ft/year,aggregate; historical boundary required,Grant 1990; raw ranges/listings not individual endpoints of transactions
+M,24 appendix table 1,1995,SoHo,appendix_Above ground_rent,16.03,USD/sq ft/year,aggregate; historical boundary required,Cushman & Wakefield Q4; raw ranges/listings not individual endpoints of transactions
+M,24 appendix table 1,1995,SoHo,appendix_Retail_rent,45–55; 75–85; 100,USD/sq ft/year,aggregate; historical boundary required,Rothstein 1995; raw ranges/listings not individual endpoints of transactions
+M,24 appendix table 1,2000,SoHo,appendix_Above ground_rent,47.32,USD/sq ft/year,aggregate; historical boundary required,Cushman & Wakefield Q4; raw ranges/listings not individual endpoints of transactions
+M,24 appendix table 1,2000,SoHo,appendix_Retail_rent,129,USD/sq ft/year,aggregate; historical boundary required,REBNY; raw ranges/listings not individual endpoints of transactions
+M,24 appendix table 1,2005,SoHo,appendix_Above ground_rent,33.54,USD/sq ft/year,aggregate; historical boundary required,Cushman & Wakefield Q4; raw ranges/listings not individual endpoints of transactions
+M,24 appendix table 1,2005,SoHo,appendix_Retail_rent,224,USD/sq ft/year,aggregate; historical boundary required,REBNY 2005 listing; raw ranges/listings not individual endpoints of transactions
+M,24 appendix table 1,2007,SoHo,appendix_Above ground_rent,58.71,USD/sq ft/year,aggregate; historical boundary required,Cushman & Wakefield Q4; differs from main table 57; raw ranges/listings not individual endpoints of transactions
+M,24 appendix table 1,2007,SoHo,appendix_Retail_rent,501,USD/sq ft/year,aggregate; historical boundary required,REBNY; raw ranges/listings not individual endpoints of transactions
+M,25 appendix table 2,1995,Chelsea,appendix_Above ground_rent,6,USD/sq ft/year,aggregate; historical boundary required,Lambert 1995; raw ranges/listings not individual endpoints of transactions
+M,25 appendix table 2,1995,Chelsea,appendix_Retail_rent,9 (1994); 15 (1996),USD/sq ft/year,aggregate; historical boundary required,Brimlow 1996; interpolated 1995 mean; raw ranges/listings not individual endpoints of transactions
+M,25 appendix table 2,1995,Chelsea,appendix_Above ground_rent,7 (1994); 9 (1996),USD/sq ft/year,aggregate; historical boundary required,Brimlow 1996; interpolated 1995 mean; raw ranges/listings not individual endpoints of transactions
+M,25 appendix table 2,2000,Chelsea,appendix_Above ground_rent,25; 25–30,USD/sq ft/year,aggregate; historical boundary required,Bagli 2000; raw ranges/listings not individual endpoints of transactions
+M,25 appendix table 2,2000,Chelsea,appendix_Retail_rent,39,USD/sq ft/year,aggregate; historical boundary required,Bagli 2000; raw ranges/listings not individual endpoints of transactions
+M,25 appendix table 2,2000,Chelsea,appendix_Above ground_rent,24–30,USD/sq ft/year,aggregate; historical boundary required,Dunlap 2000; raw ranges/listings not individual endpoints of transactions
+M,25 appendix table 2,2000,Chelsea,appendix_Above ground_rent,25.74,USD/sq ft/year,aggregate; historical boundary required,Gray 2000; raw ranges/listings not individual endpoints of transactions
+M,25 appendix table 2,2000,Chelsea,appendix_Above ground_rent,28,USD/sq ft/year,aggregate; historical boundary required,Weiss 2000; raw ranges/listings not individual endpoints of transactions
+M,25 appendix table 2,2000,Chelsea,appendix_Retail_rent,40,USD/sq ft/year,aggregate; historical boundary required,Weiss 2000; raw ranges/listings not individual endpoints of transactions
+M,25 appendix table 2,2005,Chelsea,appendix_Retail_rent,48,USD/sq ft/year,aggregate; historical boundary required,Choi 2005; raw ranges/listings not individual endpoints of transactions
+M,25 appendix table 2,2005,Chelsea,appendix_Above ground_rent,35–40,USD/sq ft/year,aggregate; historical boundary required,Elliot 2005; raw ranges/listings not individual endpoints of transactions
+M,25 appendix table 2,2005,Chelsea,appendix_Above ground_rent,32,USD/sq ft/year,aggregate; historical boundary required,Holusha 2005a; raw ranges/listings not individual endpoints of transactions
+M,25 appendix table 2,2005,Chelsea,appendix_Above ground_rent,34,USD/sq ft/year,aggregate; historical boundary required,Holusha 2005b; raw ranges/listings not individual endpoints of transactions
+M,25 appendix table 2,2005,Chelsea,appendix_Retail_rent,55,USD/sq ft/year,aggregate; historical boundary required,Mason 2005; raw ranges/listings not individual endpoints of transactions
+M,25 appendix table 2,2005,Chelsea,appendix_Retail_rent,52,USD/sq ft/year,aggregate; historical boundary required,Radomsky 2005; raw ranges/listings not individual endpoints of transactions
+M,25 appendix table 2,2005,Chelsea,appendix_Above ground_rent,30–32; 52,USD/sq ft/year,aggregate; historical boundary required,Weiss 2005; raw ranges/listings not individual endpoints of transactions
+M,25 appendix table 2,2007,Chelsea,appendix_Retail_rent,80,USD/sq ft/year,aggregate; historical boundary required,Kazakina 2008; raw ranges/listings not individual endpoints of transactions
+M,25 appendix table 2,2007,Chelsea,appendix_Retail_rent,80–85,USD/sq ft/year,aggregate; historical boundary required,Killeen 2007; raw ranges/listings not individual endpoints of transactions
+M,25 appendix table 2,2007,Chelsea,appendix_Above ground_rent,35–40,USD/sq ft/year,aggregate; historical boundary required,Killeen 2007; raw ranges/listings not individual endpoints of transactions
+M,25 appendix table 2,2007,Chelsea,appendix_Above ground_rent,38,USD/sq ft/year,aggregate; historical boundary required,New York Real Estate Journal 2007; raw ranges/listings not individual endpoints of transactions
+M,25 appendix table 2,2007,Chelsea,appendix_Above ground_rent,65–75,USD/sq ft/year,aggregate; historical boundary required,Real Estate Weekly 2007; raw ranges/listings not individual endpoints of transactions
+M,25 appendix table 2,2007,Chelsea,appendix_Above ground_rent,35; 45; 35,USD/sq ft/year,aggregate; historical boundary required,Sinvin Realty listings; raw ranges/listings not individual endpoints of transactions
+M,25 appendix table 2,2007,Chelsea,appendix_Above ground_rent,40,USD/sq ft/year,aggregate; historical boundary required,The Real Deal 2007; raw ranges/listings not individual endpoints of transactions
+M,4,2007,New York City,NYC_guide_listings,934,galleries,aggregate; historical boundary required,27 PO-box and 18 missing-address listings omitted from mapping
+M,4,2007,New York City,PO_box_exclusions,27,listings,aggregate; historical boundary required,No physical address
+M,4,2007,New York City,missing_address_exclusions,18,listings,aggregate; historical boundary required,Not geocoded
+M,4,2005 survey cited,New York City,rent_share_small_gallery,38,percent operating revenue,aggregate; historical boundary required,Survey proxy; not every gallery
+M,4,2005 survey cited,New York City,rent_share_large_gallery,22,percent operating revenue,aggregate; historical boundary required,Large means annual sales above USD500000
+M,6 fn16,2005 survey,New York City,gallery_survey_owned,12,of 83 respondents,aggregate; historical boundary required,Personal communication 2008
+M,6 fn16,2005 survey,New York City,gallery_survey_rented,71,of 83 respondents,aggregate; historical boundary required,Chelsea rented21/22; SoHo3/4
+M,6 fn16,2005 survey,Chelsea,Chelsea_gallery_survey_rented,21,of 22 respondents,aggregate; historical boundary required,Small subgroup sample
+M,6 fn16,2005 survey,SoHo,SoHo_gallery_survey_rented,3,of 4 respondents,aggregate; historical boundary required,Very small subgroup sample
+M,6,study methods,Chelsea,Chelsea_rent_sources,19,sources,aggregate; historical boundary required,Yielded 25 listings
+M,6,study methods,Chelsea,Chelsea_rent_listings,25,listings,aggregate; historical boundary required,Mixed deals and market ranges
+M,4 fn6,1990,TriBeCa,TriBeCa_in_SoHo_count,20,galleries,aggregate; historical boundary required,Included in SoHo ZIP group
+M,4 fn6,2005,TriBeCa,TriBeCa_in_SoHo_count,25,galleries,aggregate; historical boundary required,Included in SoHo ZIP group
+M,4 fn6,2007,TriBeCa,TriBeCa_in_SoHo_count,14,galleries,aggregate; historical boundary required,Included in SoHo ZIP group
+M,9,2005,Chelsea,arts_visitor_share,64,percent,aggregate; historical boundary required,Cites Scanlon Appendix D2; verify survey scope
+M,9,2005,Midtown,arts_visitor_share,27,percent,aggregate; historical boundary required,Cites Scanlon Appendix D2
+M,9,2005,SoHo,arts_visitor_share,2,percent,aggregate; historical boundary required,Cites Scanlon Appendix D2
+M,9 fn18,2007-08,Chelsea,alternative_gallery_count,328,galleries,aggregate; historical boundary required,chelseaartgalleries.com; differs from Art in America
+M,9 fn18,2007,Chelsea,alternative_gallery_count,320,galleries,aggregate; historical boundary required,Art Now Gallery Guide
+M,9 fn18,2007,SoHo,alternative_gallery_count,50,galleries,aggregate; historical boundary required,Art Now Gallery Guide
+M,9 fn18,2008,Chelsea,gallery_count,298,galleries,aggregate; historical boundary required,Art in America 2008
+M,9 fn18,2008,SoHo,gallery_count,104,galleries,aggregate; historical boundary required,Art in America 2008
+M,9 fn18,2008,West Village,gallery_count,16,galleries,aggregate; historical boundary required,Art in America 2008
+M,9 fn19,2002,SoHo,ground_rent_spring,125,USD/sq ft/year,aggregate; historical boundary required,Different season from main series
+M,10 fn20,2008,SoHo,ground_rent_spring,424,USD/sq ft/year,aggregate; historical boundary required,Not a main-series observation
+M,11,2001,SoHo,upper_rent_Q1,47.8,USD/sq ft/year,aggregate; historical boundary required,Temporal peak described
+M,11,2007,SoHo,upper_rent_Q1,49.63,USD/sq ft/year,aggregate; historical boundary required,Not Q4 appendix or rounded table
+M,11 fn21,2000,SoHo,upper_rent_variant,34.02,USD/sq ft/year,aggregate; historical boundary required,Conflicts with table3 47 and appendix47.32
+M,9,through 2007,Chelsea,ground_rent_prose_ceiling,81,USD/sq ft/year,aggregate; historical boundary required,Conflicts with table2 82
+M,13 fn23,1978 guide cited,SoHo,artist_population_guide_estimate,5000,artists,aggregate; historical boundary required,Booster source; not census
+M,14,1995,Chelsea,single_story_sale_price,50–75,USD/sq ft,aggregate; historical boundary required,"Purchase price, not annual rent"
+M,14,1997,Chelsea,single_story_sale_price,150–200,USD/sq ft,aggregate; historical boundary required,"Purchase price, not annual rent"
+M,17,1980 rule described,SoHo,retail_manufacturing_threshold,3600,sq ft,aggregate; historical boundary required,Historical regulation; special exemption possible
+M,3 fn5,2007 source,Manhattan,US_auction_volume_in_Manhattan,46,percent,aggregate; historical boundary required,"Auction volume, not all art transactions"
+M,8,1987,Chelsea,Dia Chelsea exhibition space opened,event,historical milestone,historical point or polygon pending,Recover original map or record
+M,16 fn27,2005-06-23,West Chelsea,Special West Chelsea District adopted,event,historical milestone,historical point or polygon pending,Recover original map or record
+M,16 fn27,2008-07,Chelsea,Historic district designated,event,historical milestone,historical point or polygon pending,Recover original map or record
+M,17 fn30,2007-03-12,SoHo,CPC retail exemption example C060492ZSM,event,historical milestone,historical point or polygon pending,Recover original map or record

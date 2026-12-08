@@ -1,0 +1,112 @@
+[
+  {
+    "event_id": "P01",
+    "date": "1961-08",
+    "date_precision": "month",
+    "title": "A.I.R. compromise",
+    "policy_effect": "Limited artist residency in commercial buildings",
+    "source": "P",
+    "source_pdf_page": "14",
+    "qualification": "Citywide precursor; distinct from 1971 SoHo legalization"
+  },
+  {
+    "event_id": "P02",
+    "date": "1964-04",
+    "date_precision": "month",
+    "title": "Article 7-B amendment",
+    "policy_effect": "Expanded legal pathway for artist occupancy",
+    "source": "P",
+    "source_pdf_page": "15–16",
+    "qualification": "Historical description; restrictive fire and mixed-use provisions remained"
+  },
+  {
+    "event_id": "P03",
+    "date": "1969-07-16",
+    "date_precision": "day",
+    "title": "Lindsay renounced LOMEX",
+    "policy_effect": "Mayor announced abandonment of expressway",
+    "source": "P",
+    "source_pdf_page": "12",
+    "qualification": "Do not equate mayoral announcement with verified formal demapping date"
+  },
+  {
+    "event_id": "P04",
+    "date": "1970-06",
+    "date_precision": "month",
+    "title": "Rent-control demand rejected",
+    "policy_effect": "Affordability protection excluded from negotiations",
+    "source": "P",
+    "source_pdf_page": "18",
+    "qualification": "Distinguish legal eligibility from long-term affordability"
+  },
+  {
+    "event_id": "P05",
+    "date": "1971-01-20",
+    "date_precision": "day",
+    "title": "CPC approved artist residency",
+    "policy_effect": "Residential use of manufacturing lofts by artists approved",
+    "source": "P",
+    "source_pdf_page": "23",
+    "qualification": "Separate from A.I.R. program and LOMEX cancellation"
+  },
+  {
+    "event_id": "P06",
+    "date": "1971-01-28",
+    "date_precision": "day",
+    "title": "Board of Estimate approved plan",
+    "policy_effect": "City approval of SoHo artist residency",
+    "source": "P",
+    "source_pdf_page": "23",
+    "qualification": "Legalization did not establish general rent protection"
+  },
+  {
+    "event_id": "P07",
+    "date": "1971-07-06",
+    "date_precision": "day",
+    "title": "Article 7-B amendment signed",
+    "policy_effect": "State amendment relaxed codes and authorized certification",
+    "source": "P",
+    "source_pdf_page": "23",
+    "qualification": "Verify original statutory text for detailed analysis"
+  },
+  {
+    "event_id": "P08",
+    "date": "1973-08-16",
+    "date_precision": "day",
+    "title": "LPC historic-district designation",
+    "policy_effect": "Protected designated building exteriors",
+    "source": "P",
+    "source_pdf_page": "32",
+    "qualification": "Architectural preservation is distinct from affordable tenure"
+  },
+  {
+    "event_id": "P09",
+    "date": "1973-10-04",
+    "date_precision": "day",
+    "title": "Historic designation confirmed",
+    "policy_effect": "Board of Estimate confirmation",
+    "source": "P",
+    "source_pdf_page": "32",
+    "qualification": "Original designation map needed for geometry"
+  },
+  {
+    "event_id": "P10",
+    "date": "1975-12",
+    "date_precision": "month",
+    "title": "J-51 conversion expansion",
+    "policy_effect": "Expanded incentive for residential conversions",
+    "source": "P",
+    "source_pdf_page": "32–33",
+    "qualification": "Not the original creation of J-51; limited early SoHo uptake"
+  },
+  {
+    "event_id": "P11",
+    "date": "1977-09",
+    "date_precision": "month",
+    "title": "Conversion regulations effective",
+    "policy_effect": "Regulations described as taking effect",
+    "source": "P",
+    "source_pdf_page": "34",
+    "qualification": "Separate policy announcement from implementation"
+  }
+]

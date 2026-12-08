@@ -1,0 +1,71 @@
+{
+  "writing_url": "https://docs.google.com/document/d/1sZh1LkZnFoiTfXTn9YCxwHQvD4JBhhRpcyGusRqye2M/edit?tab=t.0",
+  "figma_file_key": "4mOoQYkhLJuPL5XZPYKHuY",
+  "workflow_node_id": "4:2",
+  "presentation_page_id": "4:11",
+  "components_page_id": "4:12",
+  "repository_url": "https://github.com/essentiallee/CCCP_Final",
+  "sync_mode": "reviewed handoff; no automatic live sync",
+  "sections": [
+    {
+      "id": "S01",
+      "title": "Introduction",
+      "figma_node_id": null,
+      "web_anchor": "s01"
+    },
+    {
+      "id": "S02",
+      "title": "Industrial district",
+      "figma_node_id": null,
+      "web_anchor": "s02"
+    },
+    {
+      "id": "S03",
+      "title": "LOMEX and policy uncertainty",
+      "figma_node_id": null,
+      "web_anchor": "s03"
+    },
+    {
+      "id": "S04",
+      "title": "Artist residency and tenure",
+      "figma_node_id": null,
+      "web_anchor": "s04"
+    },
+    {
+      "id": "S05",
+      "title": "Preservation and conversion",
+      "figma_node_id": null,
+      "web_anchor": "s05"
+    },
+    {
+      "id": "S06",
+      "title": "Gallery migration",
+      "figma_node_id": null,
+      "web_anchor": "s06"
+    },
+    {
+      "id": "S07",
+      "title": "Platform dependence",
+      "figma_node_id": null,
+      "web_anchor": "s07"
+    },
+    {
+      "id": "S08",
+      "title": "Computational direction",
+      "figma_node_id": null,
+      "web_anchor": "s08"
+    },
+    {
+      "id": "S09",
+      "title": "Ownership alternatives",
+      "figma_node_id": null,
+      "web_anchor": "s09"
+    },
+    {
+      "id": "S10",
+      "title": "Conclusion",
+      "figma_node_id": null,
+      "web_anchor": "s10"
+    }
+  ]
+}
