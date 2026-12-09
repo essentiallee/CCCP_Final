@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "inputs": {
+    "evidence": {
+      "filename": "SoHo_Evidence_Register.csv",
+      "sha256": "06b8021f7f41e3ac54ff86bfa0763c5c1cc67efd4f928982d63f84499d4d3560",
+      "rows": 302
+    },
+    "early_venues": {
+      "filename": "SoHo_Early_Venues_Geocoding_Register.csv",
+      "sha256": "a69bd77dea758bdc25ce6e61b04fe7aed8dbce7a4c68da63e7e893edef6b70b7",
+      "rows": 24
+    },
+    "policy_events": {
+      "filename": "policy_events.csv",
+      "sha256": "6e67dcb54585db7a679a2a09a7447ca170635f6764b25c9f620e19e8d8299dc9",
+      "rows": 11
+    }
+  },
+  "outputs": [
+    "evidence.json",
+    "early_venues.json",
+    "policy_events.json"
+  ],
+  "notes": [
+    "Published evidence values remain strings; ranges are not reduced to point estimates.",
+    "Missing coordinates are JSON null; coordinates require verified status.",
+    "Aggregate gallery counts do not identify individual relocation or residential displacement.",
+    "This processing step does not calculate the separate descriptive analysis metrics."
+  ]
+}

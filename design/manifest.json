@@ -67,5 +67,8 @@
       "figma_node_id": null,
       "web_anchor": "s10"
     }
-  ]
+  ],
+  "analysis_url": "https://docs.google.com/document/d/1sZh1LkZnFoiTfXTn9YCxwHQvD4JBhhRpcyGusRqye2M/edit?tab=t.uvmkmvsm2bnt",
+  "analysis_local_path": "docs/data_analysis.md",
+  "map_provenance_path": "data/raw/historical_maps/provenance.json"
 }

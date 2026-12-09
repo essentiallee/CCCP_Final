@@ -1,4 +1,13 @@
 {
-  "folders": [{"path": "."}],
-  "settings": {"files.exclude": {"**/__pycache__": true}}
+  "folders": [
+    {
+      "path": "."
+    }
+  ],
+  "settings": {
+    "files.exclude": {
+      "**/__pycache__": true
+    },
+    "markdown.validate.enabled": true
+  }
 }

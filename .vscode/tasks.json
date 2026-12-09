@@ -1,12 +1,47 @@
 {
   "version": "2.0.0",
-  "tasks": [{
-    "label": "Build presentation data",
-    "type": "process",
-    "command": "python3",
-    "args": ["${workspaceFolder}/analysis/build_presentation_data.py"],
-    "options": {"cwd": "${workspaceFolder}"},
-    "problemMatcher": [],
-    "group": {"kind": "build", "isDefault": true}
-  }]
+  "tasks": [
+    {
+      "label": "Build presentation data",
+      "type": "process",
+      "command": "python3",
+      "args": [
+        "${workspaceFolder}/analysis/build_presentation_data.py"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": [],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "Analyze SoHo evidence",
+      "type": "process",
+      "command": "python3",
+      "args": [
+        "${workspaceFolder}/analysis/analyze_soho_data.py"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": [],
+      "group": "build"
+    },
+    {
+      "label": "Process SoHo data",
+      "type": "process",
+      "command": "python3",
+      "args": [
+        "${workspaceFolder}/analysis/process_soho_data.py"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": [],
+      "group": "build"
+    }
+  ]
 }

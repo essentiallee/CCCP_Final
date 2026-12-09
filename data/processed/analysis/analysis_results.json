@@ -1,0 +1,2176 @@
+{
+  "input": "SoHo_Evidence_Register.csv",
+  "metrics": [
+    {
+      "metric": "1971 example loft rent change",
+      "value": 100.0,
+      "unit": "%",
+      "formula": "(end / start - 1) * 100",
+      "inputs": [
+        {
+          "source": "P",
+          "source_pdf_page": "24",
+          "period": "1971",
+          "geography": "SoHo",
+          "metric": "2500_sqft_loft_monthly_rent_start",
+          "value_as_published": "150",
+          "unit": "USD/month",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Example within year",
+          "csv_line": 58
+        },
+        {
+          "source": "P",
+          "source_pdf_page": "24",
+          "period": "1971",
+          "geography": "SoHo",
+          "metric": "2500_sqft_loft_monthly_rent_end",
+          "value_as_published": "300",
+          "unit": "USD/month",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Example within year",
+          "csv_line": 59
+        }
+      ],
+      "note": "One nominal example within 1971; not a representative rental index."
+    },
+    {
+      "metric": "1971 certified artists",
+      "value": 15.285714285714286,
+      "unit": "%",
+      "formula": "numerator / denominator * 100",
+      "inputs": [
+        {
+          "source": "P",
+          "source_pdf_page": "25",
+          "period": "spring 1971",
+          "geography": "SoHo",
+          "metric": "certified_artists",
+          "value_as_published": "107",
+          "unit": "artists",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Denominator 700 artists",
+          "csv_line": 61
+        },
+        {
+          "source": "P",
+          "source_pdf_page": "25",
+          "period": "spring 1971",
+          "geography": "SoHo",
+          "metric": "artists_certification_denominator",
+          "value_as_published": "700",
+          "unit": "artists",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Not same denominator as 1972 residents",
+          "csv_line": 62
+        }
+      ],
+      "note": "Keep the stated population and date; certification denominators differ."
+    },
+    {
+      "metric": "1972 certified residents",
+      "value": 17.2,
+      "unit": "%",
+      "formula": "numerator / denominator * 100",
+      "inputs": [
+        {
+          "source": "P",
+          "source_pdf_page": "25",
+          "period": "1972-06",
+          "geography": "SoHo",
+          "metric": "certified_residents",
+          "value_as_published": "344",
+          "unit": "residents",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Denominator 2000 residents",
+          "csv_line": 63
+        },
+        {
+          "source": "P",
+          "source_pdf_page": "25",
+          "period": "1972-06",
+          "geography": "SoHo",
+          "metric": "certification_resident_denominator",
+          "value_as_published": "2000",
+          "unit": "residents",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Not same denominator as 1971 artists",
+          "csv_line": 64
+        }
+      ],
+      "note": "Keep the stated population and date; certification denominators differ."
+    },
+    {
+      "metric": "1977 residential conversion share",
+      "value": 32.072072072072075,
+      "unit": "%",
+      "formula": "numerator / denominator * 100",
+      "inputs": [
+        {
+          "source": "P",
+          "source_pdf_page": "33–34",
+          "period": "1977",
+          "geography": "SoHo",
+          "metric": "residentially_converted",
+          "value_as_published": "178",
+          "unit": "buildings",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "32.1 percent; not all legal or subsidized",
+          "csv_line": 94
+        },
+        {
+          "source": "P",
+          "source_pdf_page": "33–34",
+          "period": "1977",
+          "geography": "SoHo",
+          "metric": "industrial_buildings",
+          "value_as_published": "555",
+          "unit": "buildings",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "43-block district",
+          "csv_line": 93
+        }
+      ],
+      "note": "Keep the stated population and date; certification denominators differ."
+    },
+    {
+      "metric": "1977 legal share of conversions",
+      "value": 7.303370786516854,
+      "unit": "%",
+      "formula": "numerator / denominator * 100",
+      "inputs": [
+        {
+          "source": "P",
+          "source_pdf_page": "33–34",
+          "period": "1977",
+          "geography": "SoHo",
+          "metric": "legal_conversions",
+          "value_as_published": "13",
+          "unit": "buildings",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Subset of 178",
+          "csv_line": 96
+        },
+        {
+          "source": "P",
+          "source_pdf_page": "33–34",
+          "period": "1977",
+          "geography": "SoHo",
+          "metric": "residentially_converted",
+          "value_as_published": "178",
+          "unit": "buildings",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "32.1 percent; not all legal or subsidized",
+          "csv_line": 94
+        }
+      ],
+      "note": "Keep the stated population and date; certification denominators differ."
+    },
+    {
+      "metric": "1977 J-51 share of conversions",
+      "value": 3.3707865168539324,
+      "unit": "%",
+      "formula": "numerator / denominator * 100",
+      "inputs": [
+        {
+          "source": "P",
+          "source_pdf_page": "33–34",
+          "period": "1977",
+          "geography": "SoHo",
+          "metric": "J51_beneficiaries",
+          "value_as_published": "6",
+          "unit": "buildings",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Not all conversions subsidized",
+          "csv_line": 97
+        },
+        {
+          "source": "P",
+          "source_pdf_page": "33–34",
+          "period": "1977",
+          "geography": "SoHo",
+          "metric": "residentially_converted",
+          "value_as_published": "178",
+          "unit": "buildings",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "32.1 percent; not all legal or subsidized",
+          "csv_line": 94
+        }
+      ],
+      "note": "Keep the stated population and date; certification denominators differ."
+    },
+    {
+      "metric": "1983 estimated artist loft-unit share",
+      "value": 64.05405405405405,
+      "unit": "%",
+      "formula": "numerator / denominator * 100",
+      "inputs": [
+        {
+          "source": "S",
+          "source_pdf_page": "5 table 1",
+          "period": "1983",
+          "geography": "SoHo",
+          "metric": "estimated_loft_units_Artists",
+          "value_as_published": "2370",
+          "unit": "count",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Cites CPC LOFTS: Balancing the Equities, p. 37; verify original",
+          "csv_line": 145
+        },
+        {
+          "source": "S",
+          "source_pdf_page": "5 table 1",
+          "period": "1983",
+          "geography": "SoHo",
+          "metric": "estimated_loft_units_Total",
+          "value_as_published": "3700",
+          "unit": "count",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Cites CPC LOFTS: Balancing the Equities, p. 37; verify original",
+          "csv_line": 147
+        }
+      ],
+      "note": "Estimated loft units, not residents or a longitudinal retention rate."
+    },
+    {
+      "metric": "SoHo gallery count change 1995–2007",
+      "value": -63.63636363636363,
+      "unit": "%",
+      "formula": "(end / start - 1) * 100",
+      "inputs": [
+        {
+          "source": "M",
+          "source_pdf_page": "8 table 1",
+          "period": "1995",
+          "geography": "SoHo",
+          "metric": "gallery_count",
+          "value_as_published": "286",
+          "unit": "galleries",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "ZIP-code groupings; SoHo includes part of TriBeCa; cannot identify individual movers",
+          "csv_line": 151
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "8 table 1",
+          "period": "2007",
+          "geography": "SoHo",
+          "metric": "gallery_count",
+          "value_as_published": "104",
+          "unit": "galleries",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "ZIP-code groupings; SoHo includes part of TriBeCa; cannot identify individual movers",
+          "csv_line": 154
+        }
+      ],
+      "note": "Net change in listed galleries; does not identify movers or residential displacement."
+    },
+    {
+      "metric": "Chelsea gallery count change 1995–2007",
+      "value": 2425.0,
+      "unit": "%",
+      "formula": "(end / start - 1) * 100",
+      "inputs": [
+        {
+          "source": "M",
+          "source_pdf_page": "8 table 1",
+          "period": "1995",
+          "geography": "Chelsea",
+          "metric": "gallery_count",
+          "value_as_published": "12",
+          "unit": "galleries",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "ZIP-code groupings; SoHo includes part of TriBeCa; cannot identify individual movers",
+          "csv_line": 156
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "8 table 1",
+          "period": "2007",
+          "geography": "Chelsea",
+          "metric": "gallery_count",
+          "value_as_published": "303",
+          "unit": "galleries",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "ZIP-code groupings; SoHo includes part of TriBeCa; cannot identify individual movers",
+          "csv_line": 159
+        }
+      ],
+      "note": "Net change in listed galleries; does not identify movers or residential displacement."
+    },
+    {
+      "metric": "Combined gallery count change 1995–2007",
+      "value": 37.98701298701299,
+      "unit": "%",
+      "formula": "(end / start - 1) * 100",
+      "inputs": [
+        {
+          "source": "M",
+          "source_pdf_page": "8 table 1",
+          "period": "1995",
+          "geography": "Combined",
+          "metric": "gallery_count",
+          "value_as_published": "308",
+          "unit": "galleries",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "ZIP-code groupings; SoHo includes part of TriBeCa; cannot identify individual movers",
+          "csv_line": 166
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "8 table 1",
+          "period": "2007",
+          "geography": "Combined",
+          "metric": "gallery_count",
+          "value_as_published": "425",
+          "unit": "galleries",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "ZIP-code groupings; SoHo includes part of TriBeCa; cannot identify individual movers",
+          "csv_line": 169
+        }
+      ],
+      "note": "Net change in listed galleries; does not identify movers or residential displacement."
+    },
+    {
+      "metric": "2007 SoHo/Chelsea ground_rent ratio",
+      "value": 6.109756097560975,
+      "unit": "multiple",
+      "formula": "numerator / denominator",
+      "inputs": [
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2007",
+          "geography": "SoHo",
+          "metric": "ground_rent",
+          "value_as_published": "501",
+          "unit": "USD/sq ft/year",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 202
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2007",
+          "geography": "Chelsea",
+          "metric": "ground_rent",
+          "value_as_published": "82",
+          "unit": "USD/sq ft/year",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 203
+        }
+      ],
+      "note": "Nominal commercial rents; SoHo upper floor uses an office-market proxy."
+    },
+    {
+      "metric": "2007 SoHo/Chelsea upper_rent ratio",
+      "value": 1.2391304347826086,
+      "unit": "multiple",
+      "formula": "numerator / denominator",
+      "inputs": [
+        {
+          "source": "M",
+          "source_pdf_page": "11 table 3",
+          "period": "2007",
+          "geography": "SoHo",
+          "metric": "upper_rent",
+          "value_as_published": "57",
+          "unit": "USD/sq ft/year",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "SoHo uses office proxy; rounded tables and appendix differ; retain as published",
+          "csv_line": 228
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "11 table 3",
+          "period": "2007",
+          "geography": "Chelsea",
+          "metric": "upper_rent",
+          "value_as_published": "46",
+          "unit": "USD/sq ft/year",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "SoHo uses office proxy; rounded tables and appendix differ; retain as published",
+          "csv_line": 229
+        }
+      ],
+      "note": "Nominal commercial rents; SoHo upper floor uses an office-market proxy."
+    },
+    {
+      "metric": "Mean auction sale change 1990–1995",
+      "value": -63.61491726990693,
+      "unit": "%",
+      "formula": "(end / start - 1) * 100",
+      "inputs": [
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "1990",
+          "geography": "Auction proxy",
+          "metric": "mean_art_sale",
+          "value_as_published": "30944",
+          "unit": "USD/work",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 172
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "1995",
+          "geography": "Auction proxy",
+          "metric": "mean_art_sale",
+          "value_as_published": "11259",
+          "unit": "USD/work",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 180
+        }
+      ],
+      "note": "Auction proxy for recent works; not artist income or gallery revenue."
+    },
+    {
+      "metric": "SoHo ground rent change 1990–1995",
+      "value": 2.6666666666666616,
+      "unit": "%",
+      "formula": "(end / start - 1) * 100",
+      "inputs": [
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "1990",
+          "geography": "SoHo",
+          "metric": "ground_rent",
+          "value_as_published": "75",
+          "unit": "USD/sq ft/year",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 170
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "1995",
+          "geography": "SoHo",
+          "metric": "ground_rent",
+          "value_as_published": "77",
+          "unit": "USD/sq ft/year",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 178
+        }
+      ],
+      "note": "Nominal dollars per square foot per year."
+    },
+    {
+      "metric": "SoHo ground mean affordability change 1995–2007",
+      "value": 52.75481544238991,
+      "unit": "%",
+      "formula": "(recalculated end / recalculated start - 1) * 100",
+      "inputs": [
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "1995",
+          "geography": "Auction proxy",
+          "metric": "mean_art_sale",
+          "value_as_published": "11259",
+          "unit": "USD/work",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 180
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "1995",
+          "geography": "SoHo",
+          "metric": "ground_rent",
+          "value_as_published": "77",
+          "unit": "USD/sq ft/year",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 178
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "1995",
+          "geography": "SoHo",
+          "metric": "ground_mean_affordability",
+          "value_as_published": "1.5",
+          "unit": "published ratio",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 182
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2007",
+          "geography": "Auction proxy",
+          "metric": "mean_art_sale",
+          "value_as_published": "111903",
+          "unit": "USD/work",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 204
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2007",
+          "geography": "SoHo",
+          "metric": "ground_rent",
+          "value_as_published": "501",
+          "unit": "USD/sq ft/year",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 202
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2007",
+          "geography": "SoHo",
+          "metric": "ground_mean_affordability",
+          "value_as_published": "2.2",
+          "unit": "published ratio",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 206
+        }
+      ],
+      "note": "Analyst calculation from rounded table inputs; not the published ratio change or a profit estimate."
+    },
+    {
+      "metric": "SoHo ground median affordability change 1995–2007",
+      "value": -44.4856107183626,
+      "unit": "%",
+      "formula": "(recalculated end / recalculated start - 1) * 100",
+      "inputs": [
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "1995",
+          "geography": "Auction proxy",
+          "metric": "median_art_sale",
+          "value_as_published": "7475",
+          "unit": "USD/work",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 181
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "1995",
+          "geography": "SoHo",
+          "metric": "ground_rent",
+          "value_as_published": "77",
+          "unit": "USD/sq ft/year",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 178
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "1995",
+          "geography": "SoHo",
+          "metric": "ground_median_affordability",
+          "value_as_published": "1.0",
+          "unit": "published ratio",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 183
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2007",
+          "geography": "Auction proxy",
+          "metric": "median_art_sale",
+          "value_as_published": "27000",
+          "unit": "USD/work",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 205
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2007",
+          "geography": "SoHo",
+          "metric": "ground_rent",
+          "value_as_published": "501",
+          "unit": "USD/sq ft/year",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 202
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2007",
+          "geography": "SoHo",
+          "metric": "ground_median_affordability",
+          "value_as_published": "0.5",
+          "unit": "published ratio",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 207
+        }
+      ],
+      "note": "Analyst calculation from rounded table inputs; not the published ratio change or a profit estimate."
+    }
+  ],
+  "affordability": [
+    {
+      "year": 1995,
+      "geography": "SoHo",
+      "floor": "ground",
+      "basis": "mean",
+      "published": 1.5,
+      "recalculated": 1.4622077922077923,
+      "difference": -0.03779220779220771,
+      "formula": "auction sale price / (100 * annual rent per sq ft)",
+      "inputs": [
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "1995",
+          "geography": "Auction proxy",
+          "metric": "mean_art_sale",
+          "value_as_published": "11259",
+          "unit": "USD/work",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 180
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "1995",
+          "geography": "SoHo",
+          "metric": "ground_rent",
+          "value_as_published": "77",
+          "unit": "USD/sq ft/year",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 178
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "1995",
+          "geography": "SoHo",
+          "metric": "ground_mean_affordability",
+          "value_as_published": "1.5",
+          "unit": "published ratio",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 182
+        }
+      ]
+    },
+    {
+      "year": 1995,
+      "geography": "SoHo",
+      "floor": "ground",
+      "basis": "median",
+      "published": 1.0,
+      "recalculated": 0.9707792207792207,
+      "difference": -0.02922077922077926,
+      "formula": "auction sale price / (100 * annual rent per sq ft)",
+      "inputs": [
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "1995",
+          "geography": "Auction proxy",
+          "metric": "median_art_sale",
+          "value_as_published": "7475",
+          "unit": "USD/work",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 181
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "1995",
+          "geography": "SoHo",
+          "metric": "ground_rent",
+          "value_as_published": "77",
+          "unit": "USD/sq ft/year",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 178
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "1995",
+          "geography": "SoHo",
+          "metric": "ground_median_affordability",
+          "value_as_published": "1.0",
+          "unit": "published ratio",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 183
+        }
+      ]
+    },
+    {
+      "year": 1995,
+      "geography": "SoHo",
+      "floor": "upper",
+      "basis": "mean",
+      "published": 7.0,
+      "recalculated": 7.036875,
+      "difference": 0.03687500000000021,
+      "formula": "auction sale price / (100 * annual rent per sq ft)",
+      "inputs": [
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "1995",
+          "geography": "Auction proxy",
+          "metric": "mean_art_sale",
+          "value_as_published": "11259",
+          "unit": "USD/work",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 180
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "11 table 3",
+          "period": "1995",
+          "geography": "SoHo",
+          "metric": "upper_rent",
+          "value_as_published": "16",
+          "unit": "USD/sq ft/year",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "SoHo uses office proxy; rounded tables and appendix differ; retain as published",
+          "csv_line": 210
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "11 table 3",
+          "period": "1995",
+          "geography": "SoHo",
+          "metric": "upper_mean_affordability",
+          "value_as_published": "7.0",
+          "unit": "published ratio",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "SoHo uses office proxy; rounded tables and appendix differ; retain as published",
+          "csv_line": 212
+        }
+      ]
+    },
+    {
+      "year": 1995,
+      "geography": "SoHo",
+      "floor": "upper",
+      "basis": "median",
+      "published": 4.7,
+      "recalculated": 4.671875,
+      "difference": -0.028125000000000178,
+      "formula": "auction sale price / (100 * annual rent per sq ft)",
+      "inputs": [
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "1995",
+          "geography": "Auction proxy",
+          "metric": "median_art_sale",
+          "value_as_published": "7475",
+          "unit": "USD/work",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 181
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "11 table 3",
+          "period": "1995",
+          "geography": "SoHo",
+          "metric": "upper_rent",
+          "value_as_published": "16",
+          "unit": "USD/sq ft/year",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "SoHo uses office proxy; rounded tables and appendix differ; retain as published",
+          "csv_line": 210
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "11 table 3",
+          "period": "1995",
+          "geography": "SoHo",
+          "metric": "upper_median_affordability",
+          "value_as_published": "4.7",
+          "unit": "published ratio",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "SoHo uses office proxy; rounded tables and appendix differ; retain as published",
+          "csv_line": 213
+        }
+      ]
+    },
+    {
+      "year": 1995,
+      "geography": "Chelsea",
+      "floor": "ground",
+      "basis": "mean",
+      "published": 9.4,
+      "recalculated": 9.3825,
+      "difference": -0.01750000000000007,
+      "formula": "auction sale price / (100 * annual rent per sq ft)",
+      "inputs": [
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "1995",
+          "geography": "Auction proxy",
+          "metric": "mean_art_sale",
+          "value_as_published": "11259",
+          "unit": "USD/work",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 180
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "1995",
+          "geography": "Chelsea",
+          "metric": "ground_rent",
+          "value_as_published": "12",
+          "unit": "USD/sq ft/year",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 179
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "1995",
+          "geography": "Chelsea",
+          "metric": "ground_mean_affordability",
+          "value_as_published": "9.4",
+          "unit": "published ratio",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 184
+        }
+      ]
+    },
+    {
+      "year": 1995,
+      "geography": "Chelsea",
+      "floor": "ground",
+      "basis": "median",
+      "published": 6.2,
+      "recalculated": 6.229166666666667,
+      "difference": 0.029166666666666785,
+      "formula": "auction sale price / (100 * annual rent per sq ft)",
+      "inputs": [
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "1995",
+          "geography": "Auction proxy",
+          "metric": "median_art_sale",
+          "value_as_published": "7475",
+          "unit": "USD/work",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 181
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "1995",
+          "geography": "Chelsea",
+          "metric": "ground_rent",
+          "value_as_published": "12",
+          "unit": "USD/sq ft/year",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 179
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "1995",
+          "geography": "Chelsea",
+          "metric": "ground_median_affordability",
+          "value_as_published": "6.2",
+          "unit": "published ratio",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 185
+        }
+      ]
+    },
+    {
+      "year": 1995,
+      "geography": "Chelsea",
+      "floor": "upper",
+      "basis": "mean",
+      "published": 15.4,
+      "recalculated": 16.084285714285713,
+      "difference": 0.6842857142857124,
+      "formula": "auction sale price / (100 * annual rent per sq ft)",
+      "inputs": [
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "1995",
+          "geography": "Auction proxy",
+          "metric": "mean_art_sale",
+          "value_as_published": "11259",
+          "unit": "USD/work",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 180
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "11 table 3",
+          "period": "1995",
+          "geography": "Chelsea",
+          "metric": "upper_rent",
+          "value_as_published": "7",
+          "unit": "USD/sq ft/year",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "SoHo uses office proxy; rounded tables and appendix differ; retain as published",
+          "csv_line": 211
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "11 table 3",
+          "period": "1995",
+          "geography": "Chelsea",
+          "metric": "upper_mean_affordability",
+          "value_as_published": "15.4",
+          "unit": "published ratio",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "SoHo uses office proxy; rounded tables and appendix differ; retain as published",
+          "csv_line": 214
+        }
+      ]
+    },
+    {
+      "year": 1995,
+      "geography": "Chelsea",
+      "floor": "upper",
+      "basis": "median",
+      "published": 10.2,
+      "recalculated": 10.678571428571429,
+      "difference": 0.47857142857142954,
+      "formula": "auction sale price / (100 * annual rent per sq ft)",
+      "inputs": [
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "1995",
+          "geography": "Auction proxy",
+          "metric": "median_art_sale",
+          "value_as_published": "7475",
+          "unit": "USD/work",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 181
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "11 table 3",
+          "period": "1995",
+          "geography": "Chelsea",
+          "metric": "upper_rent",
+          "value_as_published": "7",
+          "unit": "USD/sq ft/year",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "SoHo uses office proxy; rounded tables and appendix differ; retain as published",
+          "csv_line": 211
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "11 table 3",
+          "period": "1995",
+          "geography": "Chelsea",
+          "metric": "upper_median_affordability",
+          "value_as_published": "10.2",
+          "unit": "published ratio",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "SoHo uses office proxy; rounded tables and appendix differ; retain as published",
+          "csv_line": 215
+        }
+      ]
+    },
+    {
+      "year": 2000,
+      "geography": "SoHo",
+      "floor": "ground",
+      "basis": "mean",
+      "published": 2.7,
+      "recalculated": 2.683798449612403,
+      "difference": -0.016201550387596964,
+      "formula": "auction sale price / (100 * annual rent per sq ft)",
+      "inputs": [
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2000",
+          "geography": "Auction proxy",
+          "metric": "mean_art_sale",
+          "value_as_published": "34621",
+          "unit": "USD/work",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 188
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2000",
+          "geography": "SoHo",
+          "metric": "ground_rent",
+          "value_as_published": "129",
+          "unit": "USD/sq ft/year",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 186
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2000",
+          "geography": "SoHo",
+          "metric": "ground_mean_affordability",
+          "value_as_published": "2.7",
+          "unit": "published ratio",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 190
+        }
+      ]
+    },
+    {
+      "year": 2000,
+      "geography": "SoHo",
+      "floor": "ground",
+      "basis": "median",
+      "published": 1.3,
+      "recalculated": 1.2751937984496124,
+      "difference": -0.024806201550387597,
+      "formula": "auction sale price / (100 * annual rent per sq ft)",
+      "inputs": [
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2000",
+          "geography": "Auction proxy",
+          "metric": "median_art_sale",
+          "value_as_published": "16450",
+          "unit": "USD/work",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 189
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2000",
+          "geography": "SoHo",
+          "metric": "ground_rent",
+          "value_as_published": "129",
+          "unit": "USD/sq ft/year",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 186
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2000",
+          "geography": "SoHo",
+          "metric": "ground_median_affordability",
+          "value_as_published": "1.3",
+          "unit": "published ratio",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 191
+        }
+      ]
+    },
+    {
+      "year": 2000,
+      "geography": "SoHo",
+      "floor": "upper",
+      "basis": "mean",
+      "published": 7.3,
+      "recalculated": 7.366170212765957,
+      "difference": 0.06617021276595736,
+      "formula": "auction sale price / (100 * annual rent per sq ft)",
+      "inputs": [
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2000",
+          "geography": "Auction proxy",
+          "metric": "mean_art_sale",
+          "value_as_published": "34621",
+          "unit": "USD/work",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 188
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "11 table 3",
+          "period": "2000",
+          "geography": "SoHo",
+          "metric": "upper_rent",
+          "value_as_published": "47",
+          "unit": "USD/sq ft/year",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "SoHo uses office proxy; rounded tables and appendix differ; retain as published",
+          "csv_line": 216
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "11 table 3",
+          "period": "2000",
+          "geography": "SoHo",
+          "metric": "upper_mean_affordability",
+          "value_as_published": "7.3",
+          "unit": "published ratio",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "SoHo uses office proxy; rounded tables and appendix differ; retain as published",
+          "csv_line": 218
+        }
+      ]
+    },
+    {
+      "year": 2000,
+      "geography": "SoHo",
+      "floor": "upper",
+      "basis": "median",
+      "published": 3.5,
+      "recalculated": 3.5,
+      "difference": 0.0,
+      "formula": "auction sale price / (100 * annual rent per sq ft)",
+      "inputs": [
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2000",
+          "geography": "Auction proxy",
+          "metric": "median_art_sale",
+          "value_as_published": "16450",
+          "unit": "USD/work",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 189
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "11 table 3",
+          "period": "2000",
+          "geography": "SoHo",
+          "metric": "upper_rent",
+          "value_as_published": "47",
+          "unit": "USD/sq ft/year",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "SoHo uses office proxy; rounded tables and appendix differ; retain as published",
+          "csv_line": 216
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "11 table 3",
+          "period": "2000",
+          "geography": "SoHo",
+          "metric": "upper_median_affordability",
+          "value_as_published": "3.5",
+          "unit": "published ratio",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "SoHo uses office proxy; rounded tables and appendix differ; retain as published",
+          "csv_line": 219
+        }
+      ]
+    },
+    {
+      "year": 2000,
+      "geography": "Chelsea",
+      "floor": "ground",
+      "basis": "mean",
+      "published": 8.8,
+      "recalculated": 8.65525,
+      "difference": -0.14475000000000016,
+      "formula": "auction sale price / (100 * annual rent per sq ft)",
+      "inputs": [
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2000",
+          "geography": "Auction proxy",
+          "metric": "mean_art_sale",
+          "value_as_published": "34621",
+          "unit": "USD/work",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 188
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2000",
+          "geography": "Chelsea",
+          "metric": "ground_rent",
+          "value_as_published": "40",
+          "unit": "USD/sq ft/year",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 187
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2000",
+          "geography": "Chelsea",
+          "metric": "ground_mean_affordability",
+          "value_as_published": "8.8",
+          "unit": "published ratio",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 192
+        }
+      ]
+    },
+    {
+      "year": 2000,
+      "geography": "Chelsea",
+      "floor": "ground",
+      "basis": "median",
+      "published": 4.2,
+      "recalculated": 4.1125,
+      "difference": -0.08750000000000036,
+      "formula": "auction sale price / (100 * annual rent per sq ft)",
+      "inputs": [
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2000",
+          "geography": "Auction proxy",
+          "metric": "median_art_sale",
+          "value_as_published": "16450",
+          "unit": "USD/work",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 189
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2000",
+          "geography": "Chelsea",
+          "metric": "ground_rent",
+          "value_as_published": "40",
+          "unit": "USD/sq ft/year",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 187
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2000",
+          "geography": "Chelsea",
+          "metric": "ground_median_affordability",
+          "value_as_published": "4.2",
+          "unit": "published ratio",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 193
+        }
+      ]
+    },
+    {
+      "year": 2000,
+      "geography": "Chelsea",
+      "floor": "upper",
+      "basis": "mean",
+      "published": 12.8,
+      "recalculated": 12.822592592592592,
+      "difference": 0.022592592592591387,
+      "formula": "auction sale price / (100 * annual rent per sq ft)",
+      "inputs": [
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2000",
+          "geography": "Auction proxy",
+          "metric": "mean_art_sale",
+          "value_as_published": "34621",
+          "unit": "USD/work",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 188
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "11 table 3",
+          "period": "2000",
+          "geography": "Chelsea",
+          "metric": "upper_rent",
+          "value_as_published": "27",
+          "unit": "USD/sq ft/year",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "SoHo uses office proxy; rounded tables and appendix differ; retain as published",
+          "csv_line": 217
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "11 table 3",
+          "period": "2000",
+          "geography": "Chelsea",
+          "metric": "upper_mean_affordability",
+          "value_as_published": "12.8",
+          "unit": "published ratio",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "SoHo uses office proxy; rounded tables and appendix differ; retain as published",
+          "csv_line": 220
+        }
+      ]
+    },
+    {
+      "year": 2000,
+      "geography": "Chelsea",
+      "floor": "upper",
+      "basis": "median",
+      "published": 6.1,
+      "recalculated": 6.092592592592593,
+      "difference": -0.007407407407407085,
+      "formula": "auction sale price / (100 * annual rent per sq ft)",
+      "inputs": [
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2000",
+          "geography": "Auction proxy",
+          "metric": "median_art_sale",
+          "value_as_published": "16450",
+          "unit": "USD/work",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 189
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "11 table 3",
+          "period": "2000",
+          "geography": "Chelsea",
+          "metric": "upper_rent",
+          "value_as_published": "27",
+          "unit": "USD/sq ft/year",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "SoHo uses office proxy; rounded tables and appendix differ; retain as published",
+          "csv_line": 217
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "11 table 3",
+          "period": "2000",
+          "geography": "Chelsea",
+          "metric": "upper_median_affordability",
+          "value_as_published": "6.1",
+          "unit": "published ratio",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "SoHo uses office proxy; rounded tables and appendix differ; retain as published",
+          "csv_line": 221
+        }
+      ]
+    },
+    {
+      "year": 2005,
+      "geography": "SoHo",
+      "floor": "ground",
+      "basis": "mean",
+      "published": 3.1,
+      "recalculated": 3.075892857142857,
+      "difference": -0.024107142857142883,
+      "formula": "auction sale price / (100 * annual rent per sq ft)",
+      "inputs": [
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2005",
+          "geography": "Auction proxy",
+          "metric": "mean_art_sale",
+          "value_as_published": "68900",
+          "unit": "USD/work",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 196
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2005",
+          "geography": "SoHo",
+          "metric": "ground_rent",
+          "value_as_published": "224",
+          "unit": "USD/sq ft/year",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 194
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2005",
+          "geography": "SoHo",
+          "metric": "ground_mean_affordability",
+          "value_as_published": "3.1",
+          "unit": "published ratio",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 198
+        }
+      ]
+    },
+    {
+      "year": 2005,
+      "geography": "SoHo",
+      "floor": "ground",
+      "basis": "median",
+      "published": 0.9,
+      "recalculated": 0.9107142857142857,
+      "difference": 0.010714285714285676,
+      "formula": "auction sale price / (100 * annual rent per sq ft)",
+      "inputs": [
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2005",
+          "geography": "Auction proxy",
+          "metric": "median_art_sale",
+          "value_as_published": "20400",
+          "unit": "USD/work",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 197
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2005",
+          "geography": "SoHo",
+          "metric": "ground_rent",
+          "value_as_published": "224",
+          "unit": "USD/sq ft/year",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 194
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2005",
+          "geography": "SoHo",
+          "metric": "ground_median_affordability",
+          "value_as_published": "0.9",
+          "unit": "published ratio",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 199
+        }
+      ]
+    },
+    {
+      "year": 2005,
+      "geography": "SoHo",
+      "floor": "upper",
+      "basis": "mean",
+      "published": 20.5,
+      "recalculated": 20.264705882352942,
+      "difference": -0.235294117647058,
+      "formula": "auction sale price / (100 * annual rent per sq ft)",
+      "inputs": [
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2005",
+          "geography": "Auction proxy",
+          "metric": "mean_art_sale",
+          "value_as_published": "68900",
+          "unit": "USD/work",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 196
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "11 table 3",
+          "period": "2005",
+          "geography": "SoHo",
+          "metric": "upper_rent",
+          "value_as_published": "34",
+          "unit": "USD/sq ft/year",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "SoHo uses office proxy; rounded tables and appendix differ; retain as published",
+          "csv_line": 222
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "11 table 3",
+          "period": "2005",
+          "geography": "SoHo",
+          "metric": "upper_mean_affordability",
+          "value_as_published": "20.5",
+          "unit": "published ratio",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "SoHo uses office proxy; rounded tables and appendix differ; retain as published",
+          "csv_line": 224
+        }
+      ]
+    },
+    {
+      "year": 2005,
+      "geography": "SoHo",
+      "floor": "upper",
+      "basis": "median",
+      "published": 6.1,
+      "recalculated": 6.0,
+      "difference": -0.09999999999999964,
+      "formula": "auction sale price / (100 * annual rent per sq ft)",
+      "inputs": [
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2005",
+          "geography": "Auction proxy",
+          "metric": "median_art_sale",
+          "value_as_published": "20400",
+          "unit": "USD/work",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 197
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "11 table 3",
+          "period": "2005",
+          "geography": "SoHo",
+          "metric": "upper_rent",
+          "value_as_published": "34",
+          "unit": "USD/sq ft/year",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "SoHo uses office proxy; rounded tables and appendix differ; retain as published",
+          "csv_line": 222
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "11 table 3",
+          "period": "2005",
+          "geography": "SoHo",
+          "metric": "upper_median_affordability",
+          "value_as_published": "6.1",
+          "unit": "published ratio",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "SoHo uses office proxy; rounded tables and appendix differ; retain as published",
+          "csv_line": 225
+        }
+      ]
+    },
+    {
+      "year": 2005,
+      "geography": "Chelsea",
+      "floor": "ground",
+      "basis": "mean",
+      "published": 13.3,
+      "recalculated": 13.25,
+      "difference": -0.05000000000000071,
+      "formula": "auction sale price / (100 * annual rent per sq ft)",
+      "inputs": [
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2005",
+          "geography": "Auction proxy",
+          "metric": "mean_art_sale",
+          "value_as_published": "68900",
+          "unit": "USD/work",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 196
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2005",
+          "geography": "Chelsea",
+          "metric": "ground_rent",
+          "value_as_published": "52",
+          "unit": "USD/sq ft/year",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 195
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2005",
+          "geography": "Chelsea",
+          "metric": "ground_mean_affordability",
+          "value_as_published": "13.3",
+          "unit": "published ratio",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 200
+        }
+      ]
+    },
+    {
+      "year": 2005,
+      "geography": "Chelsea",
+      "floor": "ground",
+      "basis": "median",
+      "published": 3.9,
+      "recalculated": 3.923076923076923,
+      "difference": 0.023076923076922995,
+      "formula": "auction sale price / (100 * annual rent per sq ft)",
+      "inputs": [
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2005",
+          "geography": "Auction proxy",
+          "metric": "median_art_sale",
+          "value_as_published": "20400",
+          "unit": "USD/work",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 197
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2005",
+          "geography": "Chelsea",
+          "metric": "ground_rent",
+          "value_as_published": "52",
+          "unit": "USD/sq ft/year",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 195
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2005",
+          "geography": "Chelsea",
+          "metric": "ground_median_affordability",
+          "value_as_published": "3.9",
+          "unit": "published ratio",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 201
+        }
+      ]
+    },
+    {
+      "year": 2005,
+      "geography": "Chelsea",
+      "floor": "upper",
+      "basis": "mean",
+      "published": 18.9,
+      "recalculated": 19.13888888888889,
+      "difference": 0.2388888888888907,
+      "formula": "auction sale price / (100 * annual rent per sq ft)",
+      "inputs": [
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2005",
+          "geography": "Auction proxy",
+          "metric": "mean_art_sale",
+          "value_as_published": "68900",
+          "unit": "USD/work",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 196
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "11 table 3",
+          "period": "2005",
+          "geography": "Chelsea",
+          "metric": "upper_rent",
+          "value_as_published": "36",
+          "unit": "USD/sq ft/year",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "SoHo uses office proxy; rounded tables and appendix differ; retain as published",
+          "csv_line": 223
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "11 table 3",
+          "period": "2005",
+          "geography": "Chelsea",
+          "metric": "upper_mean_affordability",
+          "value_as_published": "18.9",
+          "unit": "published ratio",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "SoHo uses office proxy; rounded tables and appendix differ; retain as published",
+          "csv_line": 226
+        }
+      ]
+    },
+    {
+      "year": 2005,
+      "geography": "Chelsea",
+      "floor": "upper",
+      "basis": "median",
+      "published": 5.6,
+      "recalculated": 5.666666666666667,
+      "difference": 0.06666666666666732,
+      "formula": "auction sale price / (100 * annual rent per sq ft)",
+      "inputs": [
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2005",
+          "geography": "Auction proxy",
+          "metric": "median_art_sale",
+          "value_as_published": "20400",
+          "unit": "USD/work",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 197
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "11 table 3",
+          "period": "2005",
+          "geography": "Chelsea",
+          "metric": "upper_rent",
+          "value_as_published": "36",
+          "unit": "USD/sq ft/year",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "SoHo uses office proxy; rounded tables and appendix differ; retain as published",
+          "csv_line": 223
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "11 table 3",
+          "period": "2005",
+          "geography": "Chelsea",
+          "metric": "upper_median_affordability",
+          "value_as_published": "5.6",
+          "unit": "published ratio",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "SoHo uses office proxy; rounded tables and appendix differ; retain as published",
+          "csv_line": 227
+        }
+      ]
+    },
+    {
+      "year": 2007,
+      "geography": "SoHo",
+      "floor": "ground",
+      "basis": "mean",
+      "published": 2.2,
+      "recalculated": 2.2335928143712573,
+      "difference": 0.03359281437125716,
+      "formula": "auction sale price / (100 * annual rent per sq ft)",
+      "inputs": [
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2007",
+          "geography": "Auction proxy",
+          "metric": "mean_art_sale",
+          "value_as_published": "111903",
+          "unit": "USD/work",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 204
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2007",
+          "geography": "SoHo",
+          "metric": "ground_rent",
+          "value_as_published": "501",
+          "unit": "USD/sq ft/year",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 202
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2007",
+          "geography": "SoHo",
+          "metric": "ground_mean_affordability",
+          "value_as_published": "2.2",
+          "unit": "published ratio",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 206
+        }
+      ]
+    },
+    {
+      "year": 2007,
+      "geography": "SoHo",
+      "floor": "ground",
+      "basis": "median",
+      "published": 0.5,
+      "recalculated": 0.5389221556886228,
+      "difference": 0.038922155688622784,
+      "formula": "auction sale price / (100 * annual rent per sq ft)",
+      "inputs": [
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2007",
+          "geography": "Auction proxy",
+          "metric": "median_art_sale",
+          "value_as_published": "27000",
+          "unit": "USD/work",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 205
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2007",
+          "geography": "SoHo",
+          "metric": "ground_rent",
+          "value_as_published": "501",
+          "unit": "USD/sq ft/year",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 202
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2007",
+          "geography": "SoHo",
+          "metric": "ground_median_affordability",
+          "value_as_published": "0.5",
+          "unit": "published ratio",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 207
+        }
+      ]
+    },
+    {
+      "year": 2007,
+      "geography": "SoHo",
+      "floor": "upper",
+      "basis": "mean",
+      "published": 19.5,
+      "recalculated": 19.632105263157897,
+      "difference": 0.1321052631578965,
+      "formula": "auction sale price / (100 * annual rent per sq ft)",
+      "inputs": [
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2007",
+          "geography": "Auction proxy",
+          "metric": "mean_art_sale",
+          "value_as_published": "111903",
+          "unit": "USD/work",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 204
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "11 table 3",
+          "period": "2007",
+          "geography": "SoHo",
+          "metric": "upper_rent",
+          "value_as_published": "57",
+          "unit": "USD/sq ft/year",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "SoHo uses office proxy; rounded tables and appendix differ; retain as published",
+          "csv_line": 228
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "11 table 3",
+          "period": "2007",
+          "geography": "SoHo",
+          "metric": "upper_mean_affordability",
+          "value_as_published": "19.5",
+          "unit": "published ratio",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "SoHo uses office proxy; rounded tables and appendix differ; retain as published",
+          "csv_line": 230
+        }
+      ]
+    },
+    {
+      "year": 2007,
+      "geography": "SoHo",
+      "floor": "upper",
+      "basis": "median",
+      "published": 4.7,
+      "recalculated": 4.7368421052631575,
+      "difference": 0.03684210526315734,
+      "formula": "auction sale price / (100 * annual rent per sq ft)",
+      "inputs": [
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2007",
+          "geography": "Auction proxy",
+          "metric": "median_art_sale",
+          "value_as_published": "27000",
+          "unit": "USD/work",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 205
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "11 table 3",
+          "period": "2007",
+          "geography": "SoHo",
+          "metric": "upper_rent",
+          "value_as_published": "57",
+          "unit": "USD/sq ft/year",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "SoHo uses office proxy; rounded tables and appendix differ; retain as published",
+          "csv_line": 228
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "11 table 3",
+          "period": "2007",
+          "geography": "SoHo",
+          "metric": "upper_median_affordability",
+          "value_as_published": "4.7",
+          "unit": "published ratio",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "SoHo uses office proxy; rounded tables and appendix differ; retain as published",
+          "csv_line": 231
+        }
+      ]
+    },
+    {
+      "year": 2007,
+      "geography": "Chelsea",
+      "floor": "ground",
+      "basis": "mean",
+      "published": 13.7,
+      "recalculated": 13.64670731707317,
+      "difference": -0.05329268292682876,
+      "formula": "auction sale price / (100 * annual rent per sq ft)",
+      "inputs": [
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2007",
+          "geography": "Auction proxy",
+          "metric": "mean_art_sale",
+          "value_as_published": "111903",
+          "unit": "USD/work",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 204
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2007",
+          "geography": "Chelsea",
+          "metric": "ground_rent",
+          "value_as_published": "82",
+          "unit": "USD/sq ft/year",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 203
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2007",
+          "geography": "Chelsea",
+          "metric": "ground_mean_affordability",
+          "value_as_published": "13.7",
+          "unit": "published ratio",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 208
+        }
+      ]
+    },
+    {
+      "year": 2007,
+      "geography": "Chelsea",
+      "floor": "ground",
+      "basis": "median",
+      "published": 3.3,
+      "recalculated": 3.292682926829268,
+      "difference": -0.007317073170731714,
+      "formula": "auction sale price / (100 * annual rent per sq ft)",
+      "inputs": [
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2007",
+          "geography": "Auction proxy",
+          "metric": "median_art_sale",
+          "value_as_published": "27000",
+          "unit": "USD/work",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 205
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2007",
+          "geography": "Chelsea",
+          "metric": "ground_rent",
+          "value_as_published": "82",
+          "unit": "USD/sq ft/year",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 203
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2007",
+          "geography": "Chelsea",
+          "metric": "ground_median_affordability",
+          "value_as_published": "3.3",
+          "unit": "published ratio",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 209
+        }
+      ]
+    },
+    {
+      "year": 2007,
+      "geography": "Chelsea",
+      "floor": "upper",
+      "basis": "mean",
+      "published": 24.3,
+      "recalculated": 24.32673913043478,
+      "difference": 0.026739130434780378,
+      "formula": "auction sale price / (100 * annual rent per sq ft)",
+      "inputs": [
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2007",
+          "geography": "Auction proxy",
+          "metric": "mean_art_sale",
+          "value_as_published": "111903",
+          "unit": "USD/work",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 204
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "11 table 3",
+          "period": "2007",
+          "geography": "Chelsea",
+          "metric": "upper_rent",
+          "value_as_published": "46",
+          "unit": "USD/sq ft/year",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "SoHo uses office proxy; rounded tables and appendix differ; retain as published",
+          "csv_line": 229
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "11 table 3",
+          "period": "2007",
+          "geography": "Chelsea",
+          "metric": "upper_mean_affordability",
+          "value_as_published": "24.3",
+          "unit": "published ratio",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "SoHo uses office proxy; rounded tables and appendix differ; retain as published",
+          "csv_line": 232
+        }
+      ]
+    },
+    {
+      "year": 2007,
+      "geography": "Chelsea",
+      "floor": "upper",
+      "basis": "median",
+      "published": 5.9,
+      "recalculated": 5.869565217391305,
+      "difference": -0.0304347826086957,
+      "formula": "auction sale price / (100 * annual rent per sq ft)",
+      "inputs": [
+        {
+          "source": "M",
+          "source_pdf_page": "10 table 2",
+          "period": "2007",
+          "geography": "Auction proxy",
+          "metric": "median_art_sale",
+          "value_as_published": "27000",
+          "unit": "USD/work",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "Nominal dollars; blank = N/A; auction works made within prior five years; ratios as published",
+          "csv_line": 205
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "11 table 3",
+          "period": "2007",
+          "geography": "Chelsea",
+          "metric": "upper_rent",
+          "value_as_published": "46",
+          "unit": "USD/sq ft/year",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "SoHo uses office proxy; rounded tables and appendix differ; retain as published",
+          "csv_line": 229
+        },
+        {
+          "source": "M",
+          "source_pdf_page": "11 table 3",
+          "period": "2007",
+          "geography": "Chelsea",
+          "metric": "upper_median_affordability",
+          "value_as_published": "5.9",
+          "unit": "published ratio",
+          "spatial_status": "aggregate; historical boundary required",
+          "qualification": "SoHo uses office proxy; rounded tables and appendix differ; retain as published",
+          "csv_line": 233
+        }
+      ]
+    }
+  ],
+  "quality_notes": [
+    "S residence table Artists: numeric subtotal 100%; 0 missing cells retained. Expected complete total: 100%.",
+    "S residence table Others: numeric subtotal 100%; 1 missing cells retained. Expected complete total: 100%.",
+    "S residence table Total: numeric subtotal 110%; 0 missing cells retained. Expected complete total: 100%.",
+    "S 1969–73 combined cohort is printed as 28%, above both subgroup shares (20% and 14%).",
+    "M table/prose/appendix rent discrepancies are retained; calculations select table rows explicitly.",
+    "Different survey, ZIP-code, zoning, and historic-district boundaries are not interchangeable.",
+    "All monetary comparisons are nominal; no inflation adjustment or causal estimate is applied."
+  ]
+}

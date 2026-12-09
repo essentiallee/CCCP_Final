@@ -1,0 +1,17 @@
+metric,value,unit,formula,note
+1971 example loft rent change,100.0,%,(end / start - 1) * 100,One nominal example within 1971; not a representative rental index.
+1971 certified artists,15.285714285714286,%,numerator / denominator * 100,Keep the stated population and date; certification denominators differ.
+1972 certified residents,17.2,%,numerator / denominator * 100,Keep the stated population and date; certification denominators differ.
+1977 residential conversion share,32.072072072072075,%,numerator / denominator * 100,Keep the stated population and date; certification denominators differ.
+1977 legal share of conversions,7.303370786516854,%,numerator / denominator * 100,Keep the stated population and date; certification denominators differ.
+1977 J-51 share of conversions,3.3707865168539324,%,numerator / denominator * 100,Keep the stated population and date; certification denominators differ.
+1983 estimated artist loft-unit share,64.05405405405405,%,numerator / denominator * 100,"Estimated loft units, not residents or a longitudinal retention rate."
+SoHo gallery count change 1995–2007,-63.63636363636363,%,(end / start - 1) * 100,Net change in listed galleries; does not identify movers or residential displacement.
+Chelsea gallery count change 1995–2007,2425.0,%,(end / start - 1) * 100,Net change in listed galleries; does not identify movers or residential displacement.
+Combined gallery count change 1995–2007,37.98701298701299,%,(end / start - 1) * 100,Net change in listed galleries; does not identify movers or residential displacement.
+2007 SoHo/Chelsea ground_rent ratio,6.109756097560975,multiple,numerator / denominator,Nominal commercial rents; SoHo upper floor uses an office-market proxy.
+2007 SoHo/Chelsea upper_rent ratio,1.2391304347826086,multiple,numerator / denominator,Nominal commercial rents; SoHo upper floor uses an office-market proxy.
+Mean auction sale change 1990–1995,-63.61491726990693,%,(end / start - 1) * 100,Auction proxy for recent works; not artist income or gallery revenue.
+SoHo ground rent change 1990–1995,2.6666666666666616,%,(end / start - 1) * 100,Nominal dollars per square foot per year.
+SoHo ground mean affordability change 1995–2007,52.75481544238991,%,(recalculated end / recalculated start - 1) * 100,Analyst calculation from rounded table inputs; not the published ratio change or a profit estimate.
+SoHo ground median affordability change 1995–2007,-44.4856107183626,%,(recalculated end / recalculated start - 1) * 100,Analyst calculation from rounded table inputs; not the published ratio change or a profit estimate.

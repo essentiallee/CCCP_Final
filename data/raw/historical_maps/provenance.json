@@ -1,0 +1,20 @@
+[
+  {
+    "filename": "LOMEX_1967_Scheme_C_LOC.jpg",
+    "source_record": "https://www.loc.gov/pictures/item/2010647133/",
+    "caption_note": "1967 feasibility study Scheme C; proposal, not built infrastructure",
+    "size_bytes": 106656,
+    "sha256": "cbf0494c7cdf014f62c68be7cf78cf1cdc6f4a4826d8bd71eb4ae47620d51e38",
+    "status": "Existing local download verified 2026-12-08",
+    "reuse_note": "Check source rights before public redistribution."
+  },
+  {
+    "filename": "LPC_SoHo_Cast_Iron_boundary.pdf",
+    "source_record": "https://www.nyc.gov/assets/lpc/downloads/pdf/maps/HistoricDistrictMaps/Manhattan/soho.pdf",
+    "caption_note": "Official district boundary reference; not verified as original 1973 scan",
+    "size_bytes": 976937,
+    "sha256": "5b465447200b44d414fb19c88af187c2b07e886257a7e6ccf9a2e62882b0e88d",
+    "status": "Existing local download verified 2026-12-08",
+    "reuse_note": "Check source rights before public redistribution."
+  }
+]

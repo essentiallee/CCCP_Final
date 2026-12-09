@@ -47,3 +47,7 @@ Figma workflow board: https://www.figma.com/design/4mOoQYkhLJuPL5XZPYKHuY/Untitl
 Repository: https://github.com/essentiallee/CCCP_Final
 
 The Google Doc controls prose and claims; Figma controls visual composition and interaction specifications; the repository controls data, analysis, and web implementation. Changes are handed over deliberately, with section IDs and source references preserved. No automatic document-to-Figma-to-code synchronization has been installed.
+
+## Supporting analysis
+
+See [data_analysis.md](data_analysis.md) for written evidence analysis, derived percentages, source discrepancies, and map limitations. The separate Google Docs evidence tab is linked in the README.

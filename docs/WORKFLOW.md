@@ -39,3 +39,9 @@ LOMEX geometry must be tied to a proposal version. Do not draw a schematic as an
 For each implemented section, record frame node ID, meaningful design revision/date, intended interactions and mobile behavior in the manifest or an accompanying design note. Export visual assets to `design/exports/` as needed. Implement maps and charts from data in code; screenshots of charts are not the analytical source.
 
 For later migration, inspect the specific approved Figma frame with the available Figma connector, reproduce its layout in `src/`, and compare the resulting view with the design. Workflow setup alone does not export a finished website.
+
+## Evidence handoff — 8 December 2026
+
+`docs/data_analysis.md` mirrors the separate Google Docs evidence tab linked in the README. Preserve PDF page locators, denominator qualifications, and the distinction between observations and calculations.
+
+Map references and source/checksum records are in `data/raw/historical_maps/`. LOMEX is 1967 Scheme C; the LPC map is a boundary reference, not verified as an original 1973 scan. Higher-resolution downloads and additional archival maps remain outstanding.
