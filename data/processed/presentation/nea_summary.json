@@ -1,0 +1,21 @@
+{
+  "source": "https://github.com/essentiallee/GIS_NEA/blob/d41f9cf87d410caf4fddaec2b379948a539e2ccd/data/funding.json",
+  "scope": "GIS_NEA filtered NYC recipient scope; signed fiscal-year net obligations",
+  "totals_usd": {
+    "2024": "15415348.31",
+    "2025": "6465444.37"
+  },
+  "change_usd": "-8949903.94",
+  "change_percent": -58.05839582745049,
+  "positive_recipients": {
+    "2024": 434,
+    "2025": 177
+  },
+  "declining_recipients": 358,
+  "limitations": [
+    "Not the national NEA budget",
+    "No causal attribution to pandemic aid expiration",
+    "Not evidence of closures or adequacy of support",
+    "Unlocated recipients retained"
+  ]
+}

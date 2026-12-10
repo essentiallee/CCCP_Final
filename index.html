@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#000000"><meta name="description" content="Security Paradox: an interactive presentation on uncertainty, artists, and industrial SoHo."><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 fill=%27black%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%278%27 fill=%27%23b3cc03%27/%3E%3C/svg%3E"><title>Security Paradox — SoHo</title><link rel="stylesheet" href="https://unpkg.com/maplibre-gl@6/dist/maplibre-gl.css"><link rel="stylesheet" href="src/styles.css?v=chapters-eight-1"></head>
+<body>
+<main class="presentation">
+<aside class="sidebar">
+<header class="identity"><h1>SECURITY PARADOX:</h1><p>Investigating Uncertainty and Artist Residency<br>through 1960–70s SoHo to the Present Art World</p></header>
+<section class="chapter-copy" aria-live="polite"><p class="chapter-count" id="chapter-count"></p><h2 id="chapter-title"></h2><p class="summary" id="summary"></p><dl id="metrics"></dl></section>
+<figure class="archive-inset" data-only="2"><a href="src/assets/LOMEX_1967_Scheme_C_LOC.jpg" target="_blank" rel="noopener"><img src="src/assets/LOMEX_1967_Scheme_C_LOC.jpg" alt="1967 Department of Highways feasibility study, Scheme C, for the proposed Lower Manhattan Expressway"></a><figcaption>1967 Scheme C · Library of Congress</figcaption></figure>
+<footer class="identity-footer"><span>Jae Hyun, Lee</span><span>MS. Critical, Conceptual, and Curatorial Practices<br>Fall 2026</span></footer>
+</aside>
+<section class="map-viewport" aria-label="Interactive map of SoHo">
+<div id="interactive-map" aria-label="MapLibre interactive New York map"></div><p id="interactive-map-status" role="status">Loading citywide map…</p>
+<div class="map-camera" id="camera"><img class="street-map" src="src/assets/soho_streets.svg" alt="Current OpenStreetMap street geometry around SoHo" draggable="false">
+<div class="place soho">SOHO</div><div class="place houston">HOUSTON STREET</div><div class="place broadway">BROADWAY</div><div class="place canal">CANAL STREET</div>
+<svg class="route" id="route" viewBox="0 0 1371 1080" aria-label="Approximate proposed LOMEX corridor" role="img"><path d="M160 560 L340 550 L525 593 L712 650 L900 708 L1080 742 L1230 660"/></svg>
+<span class="route-label west" data-only="2">WEST SIDE / HOLLAND TUNNEL</span><span class="route-label east" data-only="2">TOWARD EAST RIVER BRIDGES</span>
+</div>
+<nav class="chapter-nav" aria-label="Chapters"><button data-chapter="1" aria-label="Chapter 1: The security paradox"><span>01</span></button><button data-chapter="2" aria-label="Chapter 2: Why SoHo?"><span>02</span></button><button data-chapter="3" aria-label="Chapter 3: A working district"><span>03</span></button></nav>
+<p class="map-heading" id="map-heading"></p>
+<article class="callout opening" data-only="1"><p class="eyebrow">THE QUESTION</p><h3>When a place becomes more secure,<br>who gains the capacity to remain?</h3><p>SoHo, 1960s–1970s<br>Uncertainty → recognition → uneven security</p></article>
+<article class="callout lomex" data-only="2"><h3>A PROPOSAL, NOT A BUILT ROAD</h3><p>A ten-lane expressway linking the west side to the East River bridges threatened the Kenmare–Broome corridor.</p><p class="source">Petrus, PDF pp. 8–12<br>1967 Scheme C is the archival reference.</p><a href="src/assets/LOMEX_1967_Scheme_C_LOC.jpg" target="_blank" rel="noopener">View archival proposal ↗</a></article>
+
+<article class="callout industrial" data-only="3"><h3>AN ACTIVE INDUSTRIAL ECONOMY</h3><p><strong>12 blocks · 650 firms · 12,700 workers<br>5.7% vacancy · $0.81 / sq ft / year</strong></p><p class="source">Rapkin’s 1963 report, as cited by Petrus, PDF pp. 5–7. Exact survey footprint pending verification.</p><button class="evidence-link" id="explore">VIEW INDUSTRIAL EVIDENCE ↗</button></article>
+<div class="map-controls" aria-label="Map controls"><button id="zoom-in" aria-label="Zoom in">+</button><button id="zoom-out" aria-label="Zoom out">−</button><button id="reset-map">Reset map</button></div>
+<div class="map-footer"><p>© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> · Current street geometry for orientation</p><p id="qualification"></p><p class="keyboard-hint">↑ ↓ Chapters · Click a dot to jump · Drag map to pan</p></div>
+<dialog id="data-dialog" aria-labelledby="dialog-title"><div class="popup" id="popup"><header class="popup-header"><h3 id="dialog-title">THE INDUSTRIAL DISTRICT / 1963</h3><button class="close" id="close-data" aria-label="Close data popup">X</button></header>
+<div role="tablist" aria-label="Data display" class="tabs"><button id="table-tab" role="tab" aria-controls="table-panel" aria-selected="true">TABLE</button><button id="chart-tab" role="tab" aria-controls="chart-panel" aria-selected="false" tabindex="-1">CHART</button></div>
+<div id="table-panel" role="tabpanel" aria-labelledby="table-tab"><table><thead><tr><th>Measure</th><th>Published value</th><th>Population / unit</th></tr></thead><tbody id="data-rows"></tbody></table></div>
+<div id="chart-panel" role="tabpanel" aria-labelledby="chart-tab" hidden><h4>LOW VACANCY. AN ACTIVE INDUSTRIAL DISTRICT.</h4><div id="chart-statistics" class="chart-statistics"></div><div id="chart-bars"></div><p>Low vacancy and substantial employment challenge the image of SoHo as an empty district waiting to be discovered.<br><small>94.3% is calculated as 100 − 5.7; it is not a separate observation.</small></p></div>
+<p class="popup-source">SOURCE&nbsp; Stephen Petrus, <cite>From Gritty to Chic</cite>, PDF pp. 5–7, reporting Rapkin (1963).<br>These are industrial-area statistics, not residential demographics. The 12-block footprint remains unverified.</p><p id="data-status" role="status"></p></div></dialog>
+</section>
+</main><script type="module" src="src/app.js?v=chapters-eight-1"></script>
+</body></html>

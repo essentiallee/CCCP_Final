@@ -70,5 +70,31 @@
   ],
   "analysis_url": "https://docs.google.com/document/d/1sZh1LkZnFoiTfXTn9YCxwHQvD4JBhhRpcyGusRqye2M/edit?tab=t.uvmkmvsm2bnt",
   "analysis_local_path": "docs/data_analysis.md",
-  "map_provenance_path": "data/raw/historical_maps/provenance.json"
+  "map_provenance_path": "data/raw/historical_maps/provenance.json",
+  "website_template_node_id": "3:5",
+  "prototype_chapters": [
+    {
+      "chapter": 1,
+      "title": "The security paradox",
+      "figma_node_id": "33:126"
+    },
+    {
+      "chapter": 2,
+      "title": "Why SoHo?",
+      "figma_node_id": "33:274"
+    },
+    {
+      "chapter": 3,
+      "title": "A working district",
+      "figma_node_id": "33:426"
+    }
+  ],
+  "prototype_data_states": {
+    "table": "33:576",
+    "chart": "33:720"
+  },
+  "implementation_status": "Chapters 1\u20133 implemented in local static website; not published.",
+  "website_entry": "index.html",
+  "interactive_map_source": "https://github.com/essentiallee/GIS_NEA",
+  "map_module": "src/interactive-map.js"
 }

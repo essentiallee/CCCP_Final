@@ -1,0 +1,42 @@
+{
+  "result": {
+    "input": {
+      "address": {
+        "address": "536 West 22nd Street, New York, NY"
+      },
+      "benchmark": {
+        "isDefault": true,
+        "benchmarkDescription": "Public Address Ranges - Current Benchmark",
+        "id": "4",
+        "benchmarkName": "Public_AR_Current"
+      }
+    },
+    "addressMatches": [
+      {
+        "tigerLine": {
+          "side": "L",
+          "tigerLineId": "640899462"
+        },
+        "coordinates": {
+          "x": -74.005721008173,
+          "y": 40.747404489575
+        },
+        "addressComponents": {
+          "zip": "10011",
+          "streetName": "22ND",
+          "preType": "",
+          "city": "NEW YORK",
+          "preDirection": "W",
+          "suffixDirection": "",
+          "fromAddress": "500",
+          "state": "NY",
+          "suffixType": "ST",
+          "toAddress": "598",
+          "suffixQualifier": "",
+          "preQualifier": ""
+        },
+        "matchedAddress": "536 W 22ND ST, NEW YORK, NY, 10011"
+      }
+    ]
+  }
+}

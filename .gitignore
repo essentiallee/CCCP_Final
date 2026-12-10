@@ -6,3 +6,6 @@ __pycache__/
 !.env.example
 node_modules/
 dist/
+
+# Re-downloadable intermediate OSM extract
+design/source/*.osm

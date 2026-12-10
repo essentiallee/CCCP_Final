@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NYC polygon map</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>body{margin:0;font:14px Arial}#map{height:100dvh}aside{position:absolute;top:18px;left:60px;z-index:900;background:white;padding:16px;max-width:340px;box-shadow:0 2px 15px #0002}h1{font-size:20px;margin:0 0 10px}.leaflet-popup-content{max-height:300px;overflow:auto}dt{font-weight:bold}dd{margin:0 0 9px}button{padding:8px;border:1px solid #aaa;background:white;cursor:pointer}</style>
+</head><body><div id="map" aria-label="Interactive polygon map"></div>
+<aside><h1>New York / source polygons</h1><p id="status">Loading verified boundary data…</p><p>Hover to highlight. Click a polygon for its attributes.</p><button id="fit">Fit source extent</button></aside>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+const status=document.getElementById('status');
+if(typeof L==='undefined'){status.textContent='Leaflet could not load. Internet access is required for this preview.';}else{
+const map=L.map('map').setView([40.73,-73.99],11);
+const tiles=L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png',{attribution:'&copy; OpenStreetMap contributors &copy; CARTO',maxZoom:20}).addTo(map);
+let layer;
+fetch('upper_manhattan_blocks.geojson').then(r=>{if(!r.ok)throw Error('GeoJSON unavailable');return r.json()}).then(data=>{
+const style={color:'#111',weight:1,fillColor:'#b3cc03',fillOpacity:.18};
+layer=L.geoJSON(data,{style,onEachFeature:(feature,shape)=>{
+shape.on({mouseover:()=>shape.setStyle({weight:2,fillOpacity:.55}),mouseout:()=>layer.resetStyle(shape)});
+const dl=document.createElement('dl');
+for(const [key,value] of Object.entries(feature.properties||{})){
+const dt=document.createElement('dt'),dd=document.createElement('dd');dt.textContent=key;dd.textContent=value===null?'Not supplied':String(value);dl.append(dt,dd);}
+if(!dl.children.length)dl.textContent='Geometry only: attribute table was not supplied.';
+shape.bindPopup(dl);
+}}).addTo(map);
+map.fitBounds(layer.getBounds(),{padding:[40,40]});status.textContent=data.features.length.toLocaleString()+' source polygons. Extent comes from the supplied data; this may be a subset of NYC.';
+document.getElementById('fit').onclick=()=>map.fitBounds(layer.getBounds(),{padding:[40,40]});
+}).catch(error=>{status.textContent='Could not load polygons. Serve the project over HTTP and check the GeoJSON path.';console.error(error);});}
+</script></body></html>

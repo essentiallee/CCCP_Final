@@ -1,0 +1,42 @@
+{
+  "result": {
+    "input": {
+      "address": {
+        "address": "420 West Broadway, New York, NY"
+      },
+      "benchmark": {
+        "isDefault": true,
+        "benchmarkDescription": "Public Address Ranges - Current Benchmark",
+        "id": "4",
+        "benchmarkName": "Public_AR_Current"
+      }
+    },
+    "addressMatches": [
+      {
+        "tigerLine": {
+          "side": "L",
+          "tigerLineId": "59660280"
+        },
+        "coordinates": {
+          "x": -74.00163798216,
+          "y": 40.725006049019
+        },
+        "addressComponents": {
+          "zip": "10012",
+          "streetName": "BROADWAY",
+          "preType": "",
+          "city": "NEW YORK",
+          "preDirection": "W",
+          "suffixDirection": "",
+          "fromAddress": "408",
+          "state": "NY",
+          "suffixType": "",
+          "toAddress": "444",
+          "suffixQualifier": "",
+          "preQualifier": ""
+        },
+        "matchedAddress": "420 W BROADWAY, NEW YORK, NY, 10012"
+      }
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "provider": "US Census Geocoder",
+  "crs": "EPSG:4326",
+  "benchmark": "Public_AR_Current",
+  "accuracy": "Address-range interpolation on current TIGER streets; not a rooftop or surveyed historical entrance",
+  "interpretation": "Documented relocations; animation paths are illustrative, not travel routes",
+  "cases": [
+    {
+      "id": "paula-cooper",
+      "name": "Paula Cooper",
+      "year": 1996,
+      "source": "https://www.paulacoopergallery.com/exhibitions/past/all/1996-1993",
+      "origin": {
+        "address": "155 Wooster Street",
+        "matched_address": "155 WOOSTER ST, NEW YORK, NY, 10012",
+        "coordinates": [
+          -73.999806046775,
+          40.725836868271
+        ],
+        "tiger_line": {
+          "side": "L",
+          "tigerLineId": "59662022"
+        }
+      },
+      "destination": {
+        "address": "534 West 21st Street",
+        "matched_address": "534 W 21ST ST, NEW YORK, NY, 10011",
+        "coordinates": [
+          -74.006069530196,
+          40.746742818465
+        ],
+        "tiger_line": {
+          "side": "L",
+          "tigerLineId": "59659693"
+        }
+      }
+    },
+    {
+      "id": "sonnabend",
+      "name": "Sonnabend",
+      "year": 2000,
+      "source": "https://www.sonnabendcollectionfoundation.org/about-who-we-are",
+      "origin": {
+        "address": "420 West Broadway",
+        "matched_address": "420 W BROADWAY, NEW YORK, NY, 10012",
+        "coordinates": [
+          -74.00163798216,
+          40.725006049019
+        ],
+        "tiger_line": {
+          "side": "L",
+          "tigerLineId": "59660280"
+        }
+      },
+      "destination": {
+        "address": "536 West 22nd Street",
+        "matched_address": "536 W 22ND ST, NEW YORK, NY, 10011",
+        "coordinates": [
+          -74.005721008173,
+          40.747404489575
+        ],
+        "tiger_line": {
+          "side": "L",
+          "tigerLineId": "640899462"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "source_filename": "nycb2010_um.shp",
+  "source_sha256": "26a56ed976c7526eb9bdf4e86f68a6800473f17320b3e96a8a22ee8b188d3de2",
+  "sidecars_present_in_source": {
+    ".shp": true,
+    ".shx": true,
+    ".dbf": true,
+    ".prj": true,
+    ".cpg": true
+  },
+  "geometry_only": false,
+  "source_crs": "EPSG:2263",
+  "source_crs_supplied_explicitly": false,
+  "output_crs": "EPSG:4326",
+  "source_features": 580,
+  "output_features": 580,
+  "output_bounds_wgs84": [
+    -73.97466534037574,
+    40.78597949782271,
+    -73.92718501742799,
+    40.82711686507402
+  ],
+  "fields": [
+    "CB2010",
+    "BoroCode",
+    "BoroName",
+    "CT2010",
+    "BCTCB2010",
+    "Shape_Leng",
+    "Shape_Area"
+  ],
+  "simplification_meters": 0,
+  "invalid_geometries_repaired": 0,
+  "bbox_selects_intersecting_features_without_clipping": null,
+  "notes": [
+    "Source extent is preserved: a subset is not expanded to citywide coverage.",
+    "Date and geography in a filename are not verified historical metadata.",
+    "Current or 2010 boundaries do not establish 1960s zoning or land use."
+  ]
+}

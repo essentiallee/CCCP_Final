@@ -1,0 +1,123 @@
+[
+  {
+    "report_year": "2021",
+    "observation_year": "2020",
+    "geography": "Global",
+    "metric": "online_sales",
+    "value": "12.4",
+    "unit": "USD billion",
+    "locator": "PDF p16 / printed p30",
+    "source": "The-Art-Market_2021.pdf",
+    "notes": "Contemporaneous estimate; report year differs from observation year"
+  },
+  {
+    "report_year": "2021",
+    "observation_year": "2020",
+    "geography": "Global",
+    "metric": "online_share",
+    "value": "25",
+    "unit": "percent",
+    "locator": "PDF p16 / printed p30",
+    "source": "The-Art-Market_2021.pdf",
+    "notes": "Share of art and antiques market value"
+  },
+  {
+    "report_year": "2022",
+    "observation_year": "2019",
+    "geography": "Global",
+    "metric": "online_share",
+    "value": "9",
+    "unit": "percent",
+    "locator": "PDF p21",
+    "source": "Art Market 2022.pdf",
+    "notes": "Historical comparison reported in 2022 vintage"
+  },
+  {
+    "report_year": "2022",
+    "observation_year": "2021",
+    "geography": "Global",
+    "metric": "online_sales",
+    "value": "13.3",
+    "unit": "USD billion",
+    "locator": "PDF p21",
+    "source": "Art Market 2022.pdf",
+    "notes": "Not artist income"
+  },
+  {
+    "report_year": "2022",
+    "observation_year": "2021",
+    "geography": "Global",
+    "metric": "online_share",
+    "value": "20",
+    "unit": "percent",
+    "locator": "PDF p21",
+    "source": "Art Market 2022.pdf",
+    "notes": "Absolute sales rose while share fell"
+  },
+  {
+    "report_year": "2023",
+    "observation_year": "2022",
+    "geography": "Global",
+    "metric": "online_sales",
+    "value": "11.0",
+    "unit": "USD billion",
+    "locator": "UBS release 4 April 2023",
+    "source": "https://www.ubs.com/global/en/media/display-page-ndp/en-20230404-art-basel.html",
+    "notes": "Supplemental official source for calendar 2022"
+  },
+  {
+    "report_year": "2025",
+    "observation_year": "2024",
+    "geography": "Global",
+    "metric": "total_sales",
+    "value": "57.5",
+    "unit": "USD billion",
+    "locator": "PDF p17",
+    "source": "The-Art-Basel-and-UBS-Art-Market-Report-2025.pdf",
+    "notes": "Use this vintage for latest total; older estimates revised"
+  },
+  {
+    "report_year": "2025",
+    "observation_year": "2024",
+    "geography": "Global",
+    "metric": "total_sales_yoy",
+    "value": "-12",
+    "unit": "percent",
+    "locator": "PDF p17",
+    "source": "The-Art-Basel-and-UBS-Art-Market-Report-2025.pdf",
+    "notes": "Value decline concentrated at high end"
+  },
+  {
+    "report_year": "2025",
+    "observation_year": "2024",
+    "geography": "Global",
+    "metric": "transaction_volume_yoy",
+    "value": "3",
+    "unit": "percent",
+    "locator": "PDF p17",
+    "source": "The-Art-Basel-and-UBS-Art-Market-Report-2025.pdf",
+    "notes": "Volume rose despite value decline"
+  },
+  {
+    "report_year": "2025",
+    "observation_year": "2024",
+    "geography": "Global",
+    "metric": "online_sales",
+    "value": "10.5",
+    "unit": "USD billion",
+    "locator": "PDF p18",
+    "source": "The-Art-Basel-and-UBS-Art-Market-Report-2025.pdf",
+    "notes": "Not NYC sales"
+  },
+  {
+    "report_year": "2025",
+    "observation_year": "2024",
+    "geography": "Global",
+    "metric": "online_share",
+    "value": "18",
+    "unit": "percent",
+    "locator": "PDF p18",
+    "source": "The-Art-Basel-and-UBS-Art-Market-Report-2025.pdf",
+    "notes": "No causal comparison with NYC grants"
+  }
+]

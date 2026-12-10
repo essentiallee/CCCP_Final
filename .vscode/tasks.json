@@ -42,6 +42,49 @@
       },
       "problemMatcher": [],
       "group": "build"
+    },
+    {
+      "label": "Preview website",
+      "type": "process",
+      "command": "python3",
+      "args": [
+        "-m",
+        "http.server",
+        "8080",
+        "--bind",
+        "127.0.0.1"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Build website",
+      "type": "process",
+      "command": "python3",
+      "args": [
+        "${workspaceFolder}/analysis/build_website.py"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": [],
+      "group": "build"
+    },
+    {
+      "label": "Convert NYC shapefile to interactive map",
+      "type": "process",
+      "command": "python3",
+      "args": [
+        "${workspaceFolder}/analysis/process_nyc_shapefile.py",
+        "--output",
+        "${workspaceFolder}/data/processed/upper_manhattan_blocks.geojson"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
     }
   ]
 }

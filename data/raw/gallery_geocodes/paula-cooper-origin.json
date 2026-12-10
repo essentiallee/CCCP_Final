@@ -1,0 +1,42 @@
+{
+  "result": {
+    "input": {
+      "address": {
+        "address": "155 Wooster Street, New York, NY"
+      },
+      "benchmark": {
+        "isDefault": true,
+        "benchmarkDescription": "Public Address Ranges - Current Benchmark",
+        "id": "4",
+        "benchmarkName": "Public_AR_Current"
+      }
+    },
+    "addressMatches": [
+      {
+        "tigerLine": {
+          "side": "L",
+          "tigerLineId": "59662022"
+        },
+        "coordinates": {
+          "x": -73.999806046775,
+          "y": 40.725836868271
+        },
+        "addressComponents": {
+          "zip": "10012",
+          "streetName": "WOOSTER",
+          "preType": "",
+          "city": "NEW YORK",
+          "preDirection": "",
+          "suffixDirection": "",
+          "fromAddress": "131",
+          "state": "NY",
+          "suffixType": "ST",
+          "toAddress": "199",
+          "suffixQualifier": "",
+          "preQualifier": ""
+        },
+        "matchedAddress": "155 WOOSTER ST, NEW YORK, NY, 10012"
+      }
+    ]
+  }
+}

@@ -35,7 +35,7 @@ The script reads the evidence registers and policy-event seed, validates unique 
 | `data/processed/` | Regenerable, browser-readable JSON. |
 | `analysis/` | Data cleaning, validation, and analysis code. |
 | `design/manifest.json` | Figma page/node references and links between narrative sections and implementation. |
-| `src/` | Reserved for the web presentation after design. No final UI has been implemented yet. |
+| `src/` | Chapters 1–3: presentation styles, navigation, vector map, and evidence popup. |
 
 ## Historical framing
 
@@ -56,3 +56,43 @@ The script uses Python’s standard library and reads the existing evidence regi
 ## Process raw research data
 
 Run **Tasks: Run Task → Process SoHo data**, or `python3 analysis/process_soho_data.py`. This validates raw CSVs and writes `evidence.json`, `early_venues.json`, `policy_events.json`, and `processing_manifest.json` under `data/processed/`. The manifest records input checksums and row counts. Published strings and qualifications are preserved; missing coordinates become null.
+
+## Website: chapters 1–3
+
+Run **Tasks → Run Task → Preview website** and open http://127.0.0.1:8080. Use chapter dots or arrow keys to navigate. Drag the map, use zoom controls, or reset the view. Chapter 3 opens the evidence table/chart; X or Escape closes it. Direct chapter links use `#chapter-1`, `#chapter-2`, and `#chapter-3`.
+
+The approved Figma design uses a static vector street map, now embedded locally so the presentation works without external map requests. Camera transitions, panning, zoom, and the proposed-route animation run in the browser. This version does not use MapLibre tiles. Current OpenStreetMap geometry is orientation only. LOMEX remains a schematic proposal; no historical parcel or survey footprint is inferred.
+
+Build with `python3 analysis/build_website.py`. Serve `dist/` to preview the publish artifact. All paths support a GitHub Pages project subdirectory. The included Pages workflow publishes on a push to main or manual dispatch once repository Settings → Pages → Source is set to GitHub Actions. Nothing has been pushed or deployed in this session.
+
+Data popups read `data/processed/evidence.json`; sources and original units remain visible. Color palette and popup states follow Figma, including the X close button. Desktop uses the approved split panel; mobile stacks the narrative above the map. Reduced-motion preferences disable animation.
+
+Map attribution: © OpenStreetMap contributors, ODbL, https://www.openstreetmap.org/copyright. See `design/FIGMA_CHAPTERS_1_3.md` for map provenance and Figma node links. The archival LOMEX image is from Library of Congress item 2010647133 (1967 Scheme C). A verified period photograph has not yet been added.
+
+## NYC shapefile conversion
+
+`analysis/process_nyc_shapefile.py` converts polygon shapefiles to WGS84 GeoJSON and creates a separate interactive Leaflet map with pan/zoom, hover highlighting, attribute popups, and fit-to-extent. The preview requires internet access for Leaflet and the CARTO basemap.
+
+Install dependencies: `python3 -m pip install -r analysis/requirements-gis.txt`. Place the complete shapefile set in `data/raw/nyc_blocks/` and run the VS Code task **Convert NYC shapefile to interactive map**. Alternatively:
+
+```sh
+python3 analysis/process_nyc_shapefile.py --input /path/to/complete_dataset.zip
+```
+
+Outputs are `data/processed/nyc_blocks.geojson`, `nyc_blocks_metadata.json`, and `nyc_blocks_map.html`. Serve the project and open `/data/processed/nyc_blocks_map.html`. The existing chapter map is unchanged until this layer has been verified.
+
+The supplied `nycb2010_um.shp` currently lacks `.prj`, `.dbf`, and `.shx`. Projection is not inferred from its name or numeric bounds. Supply the companion files, preferably as their original ZIP. If the projection is independently verified, `--source-crs` accepts that CRS; `--allow-geometry-only` explicitly permits missing attributes. A missing spatial index is rebuilt on a temporary copy. No raw input is modified.
+
+Optional `--bbox WEST SOUTH EAST NORTH` selects intersecting features in WGS84 without clipping them. `--simplify-meters` simplifies in NYC UTM coordinates. Invalid source polygons stop conversion unless `--repair` is explicitly supplied. Metadata records CRS, feature counts, bounds, missing sidecars, and processing choices. A neighborhood subset is never described as citywide coverage, and a modern boundary is never treated as historic zoning.
+
+### Verified Upper Manhattan dataset
+
+The complete `nycb2010_um` shapefile set is now available under `data/raw/nyc_blocks/`, copied from the supplied GIS course folder. Its .prj identifies EPSG:2263. Conversion exported 580 census-block polygons to `data/processed/upper_manhattan_blocks.geojson`, with attributes retained and a metadata file. Open `http://127.0.0.1:8080/data/processed/upper_manhattan_blocks_map.html` while the preview server runs.
+
+The layer covers Upper Manhattan, not SoHo or the whole city. Its extent is approximately longitude −73.975 to −73.927 and latitude 40.786 to 40.827. Keep it separate from the SoHo presentation; a full-city or Lower Manhattan source is needed for that location. Browser verification confirmed 580 polygon paths, loaded basemap tiles, and attribute popups.
+
+## GIS_NEA map integration
+
+The main presentation now uses MapLibre GL JS v6 with the citywide borough/water GeoJSON from `essentiallee/GIS_NEA/data/basemap.geojson`, adapted from that project’s `js/story.js`. Source metadata is preserved in `data/processed/map/basemap-sources.json`. City-scale chapter 1 transitions to SoHo detail for chapters 2–3. Local OSM streets provide the detailed street network; all map overlays use geographic coordinates. LOMEX remains a schematic proposal, not a surveyed boundary.
+
+Map code: `src/interactive-map.js`. GeoJSON: `data/processed/map/`. MapLibre library/CSS load from unpkg and require internet access. If initialization fails, the original local vector map remains available. Funding, recipient, NTA analysis, and scenario layers from GIS_NEA are not imported. The Upper Manhattan census-block map remains a separate dataset/preview. This supersedes the earlier SVG-only implementation note.

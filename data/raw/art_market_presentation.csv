@@ -1,0 +1,12 @@
+report_year,observation_year,geography,metric,value,unit,locator,source,notes
+2021,2020,Global,online_sales,12.4,USD billion,PDF p16 / printed p30,The-Art-Market_2021.pdf,Contemporaneous estimate; report year differs from observation year
+2021,2020,Global,online_share,25,percent,PDF p16 / printed p30,The-Art-Market_2021.pdf,Share of art and antiques market value
+2022,2019,Global,online_share,9,percent,PDF p21,Art Market 2022.pdf,Historical comparison reported in 2022 vintage
+2022,2021,Global,online_sales,13.3,USD billion,PDF p21,Art Market 2022.pdf,Not artist income
+2022,2021,Global,online_share,20,percent,PDF p21,Art Market 2022.pdf,Absolute sales rose while share fell
+2023,2022,Global,online_sales,11.0,USD billion,UBS release 4 April 2023,https://www.ubs.com/global/en/media/display-page-ndp/en-20230404-art-basel.html,Supplemental official source for calendar 2022
+2025,2024,Global,total_sales,57.5,USD billion,PDF p17,The-Art-Basel-and-UBS-Art-Market-Report-2025.pdf,Use this vintage for latest total; older estimates revised
+2025,2024,Global,total_sales_yoy,-12,percent,PDF p17,The-Art-Basel-and-UBS-Art-Market-Report-2025.pdf,Value decline concentrated at high end
+2025,2024,Global,transaction_volume_yoy,3,percent,PDF p17,The-Art-Basel-and-UBS-Art-Market-Report-2025.pdf,Volume rose despite value decline
+2025,2024,Global,online_sales,10.5,USD billion,PDF p18,The-Art-Basel-and-UBS-Art-Market-Report-2025.pdf,Not NYC sales
+2025,2024,Global,online_share,18,percent,PDF p18,The-Art-Basel-and-UBS-Art-Market-Report-2025.pdf,No causal comparison with NYC grants
