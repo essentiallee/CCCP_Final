@@ -1,6 +1,6 @@
-import {installGalleryEvidence} from './gallery-evidence.js?v=script-review-1';
-import {extraChapters,installChapterViews,loadPresentationCharts} from './chapter-views.js?v=script-review-1';
-import { createInteractiveMap } from './interactive-map.js?v=script-review-1';
+import {installGalleryEvidence} from './gallery-evidence.js?v=figma-copy-2';
+import {extraChapters,installChapterViews,loadPresentationCharts} from './chapter-views.js?v=figma-copy-2';
+import { createInteractiveMap } from './interactive-map.js?v=figma-copy-2';
 let liveMap=null;
 const $ = (selector) => document.querySelector(selector);
 const chapters = [
