@@ -96,3 +96,22 @@ The layer covers Upper Manhattan, not SoHo or the whole city. Its extent is appr
 The main presentation now uses MapLibre GL JS v6 with the citywide borough/water GeoJSON from `essentiallee/GIS_NEA/data/basemap.geojson`, adapted from that project’s `js/story.js`. Source metadata is preserved in `data/processed/map/basemap-sources.json`. City-scale chapter 1 transitions to SoHo detail for chapters 2–3. Local OSM streets provide the detailed street network; all map overlays use geographic coordinates. LOMEX remains a schematic proposal, not a surveyed boundary.
 
 Map code: `src/interactive-map.js`. GeoJSON: `data/processed/map/`. MapLibre library/CSS load from unpkg and require internet access. If initialization fails, the original local vector map remains available. Funding, recipient, NTA analysis, and scenario layers from GIS_NEA are not imported. The Upper Manhattan census-block map remains a separate dataset/preview. This supersedes the earlier SVG-only implementation note.
+
+### Eight-chapter presentation and gallery geocoding
+
+The website reflects the Figma presentation through chapter 8. Chapter 5 fades
+LOMEX, explicitly advances the historical period, then animates two documented
+relocations: Paula Cooper (1996) and Sonnabend (2000). Reset map replays it;
+leaving the chapter cancels it. Reduced motion shows the final locations.
+
+Run `python3 analysis/geocode_gallery_migrations.py` to rebuild the gallery
+coordinates. It retains the four original Census responses in
+`data/raw/gallery_geocodes/` and exports EPSG:4326 coordinates and historical
+address sources in `data/processed/map/gallery_migrations.json`.
+These are current TIGER address-range interpolations, not rooftop points or
+surveyed historical entrances. Geographic endpoints stay fixed during pan/zoom;
+interpolated movement illustrates relocation, not an observed travel route.
+Historical evidence confirms the addresses and dates independently of geocoding.
+
+`src/chapter-views.js` defines the editable chapter layouts; chapter 7 reads the
+processed market and NEA evidence from `data/processed/presentation/`.

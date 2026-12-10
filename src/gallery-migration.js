@@ -17,7 +17,7 @@ export async function galleryMigration(map, gl, node){
     note.textContent=stage===0?'The unbuilt corridor fades before the story advances.':'Decades later: two documented moves, not an immediate effect of the 1969 announcement.';
     if(stage===1||reduce()){markers.forEach(m=>m.addTo(map));setAddresses(false);}if(stage>=2){markers.forEach(m=>m.addTo(map));setAddresses(true);}}
    map.setPaintProperty('lomex','line-opacity',Math.max(0,1-elapsed/2400));
-   markers.forEach((marker,i)=>{const c=data.cases[i],progress=Math.max(0,Math.min(1,(elapsed-(i?8000:5200))/2500));const eased=progress*progress*(3-2*progress);marker.setLngLat(c.origin.coordinates.map((v,a)=>v+(c.destination.coordinates[a]-v)*eased));});
+   markers.forEach((marker,i)=>{const c=data.cases[i],progress=Math.max(0,Math.min(1,(elapsed-(i?8000:5200))/2500));const eased=progress*progress*(3-2*progress);const position=c.origin.coordinates.map((v,a)=>v+(c.destination.coordinates[a]-v)*eased);marker.setLngLat(position);marker.getElement().dataset.coordinates=JSON.stringify(position);});
    if(elapsed<10500)frame=requestAnimationFrame(tick);else{node.dataset.migration='complete';era.textContent='LATER RELOCATIONS / 1996–2000';}
   }frame=requestAnimationFrame(tick);
  }

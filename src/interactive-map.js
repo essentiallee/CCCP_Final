@@ -1,4 +1,4 @@
-import { galleryMigration } from './gallery-migration.js?v=chapters-eight-1';
+import { galleryMigration } from './gallery-migration.js?v=chapters-eight-2';
 /* MapLibre citywide geography adapted from essentiallee/GIS_NEA js/story.js.
  * Analytical funding layers are intentionally not imported into the SoHo story.
  */
