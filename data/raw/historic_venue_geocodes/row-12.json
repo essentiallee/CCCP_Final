@@ -1,0 +1,42 @@
+{
+  "result": {
+    "input": {
+      "address": {
+        "address": "106 Prince Street, New York, NY"
+      },
+      "benchmark": {
+        "isDefault": true,
+        "benchmarkDescription": "Public Address Ranges - Current Benchmark",
+        "id": "4",
+        "benchmarkName": "Public_AR_Current"
+      }
+    },
+    "addressMatches": [
+      {
+        "tigerLine": {
+          "side": "L",
+          "tigerLineId": "59653749"
+        },
+        "coordinates": {
+          "x": -73.999232534344,
+          "y": 40.72488393149
+        },
+        "addressComponents": {
+          "zip": "10012",
+          "streetName": "PRINCE",
+          "preType": "",
+          "city": "NEW YORK",
+          "preDirection": "",
+          "suffixDirection": "",
+          "fromAddress": "94",
+          "state": "NY",
+          "suffixType": "ST",
+          "toAddress": "108",
+          "suffixQualifier": "",
+          "preQualifier": ""
+        },
+        "matchedAddress": "106 PRINCE ST, NEW YORK, NY, 10012"
+      }
+    ]
+  }
+}

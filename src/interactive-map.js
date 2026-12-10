@@ -1,4 +1,4 @@
-import { galleryMigration } from './gallery-migration.js?v=chapters-eight-2';
+import { galleryMigration } from './gallery-migration.js?v=workflow-revision-2';
 /* MapLibre citywide geography adapted from essentiallee/GIS_NEA js/story.js.
  * Analytical funding layers are intentionally not imported into the SoHo story.
  */
@@ -16,7 +16,7 @@ export async function createInteractiveMap() {
     map.addControl(new MapLibrary.ScaleControl({maxWidth:100,unit:'metric'}),'bottom-left');
     const cameras={1:{center:[-73.99,40.73],zoom:10.3},2:{center:[-74.001,40.723],zoom:14.3},3:{center:[-74.001,40.725],zoom:14.5}};
     Object.assign(cameras,{4:{center:[-74.001,40.725],zoom:14.3},5:{center:[-74.004,40.736],zoom:13.1},6:cameras[1],7:cameras[1],8:cameras[1]});
-    const labels=[];
+    const labels=[];const chelseaStreets=[];
     let routeCoordinates=[], cumulative=[], routeLength=0, animationFrame=0;
     const empty={type:'FeatureCollection',features:[]};
     function stopRoute(){cancelAnimationFrame(animationFrame);animationFrame=0;}
@@ -54,26 +54,32 @@ export async function createInteractiveMap() {
     }
     function chapter(n){
       active=n;if(!ready)return;stopRoute();migration?.stop();map.stop();
-      map.easeTo({...cameras[n],duration:reduce?0:1600,pitch:0,bearing:0,essential:false});
+      map.easeTo({...cameras[n],duration:reduce?0:n===5?650:1600,pitch:0,bearing:0,essential:false});
       for(const layer of ['lomex','lomex-head'])map.setLayoutProperty(layer,'visibility',n===2?'visible':'none');
       map.setPaintProperty('lomex','line-opacity',1);
       if(n===5)migration?.start();
       if(n===2)startRoute();else{node.dataset.routeAnimation='stopped';map.getSource('proposal-head').setData(empty);}
-      labels.forEach((marker,i)=>{marker.getElement().hidden=(n===1||map.getZoom()<12.8)&&i!==0;});
+      if(labels[0])labels[0].setLngLat(n===5?[-73.996,40.7195]:[-74.0015,40.725]);
+      labels.forEach((marker,i)=>{marker.getElement().hidden=(n===1||map.getZoom()<12.8||n===5)&&i!==0;});chelseaStreets.forEach(m=>m.getElement().hidden=n!==5);
     }
-    map.on('zoom',()=>labels.forEach((marker,i)=>{marker.getElement().hidden=(active===1||map.getZoom()<12.8)&&i!==0;}));
+    map.on('zoom',()=>labels.forEach((marker,i)=>{marker.getElement().hidden=(active===1||map.getZoom()<12.8||active===5)&&i!==0;}));
     motionPreference.addEventListener('change',event=>{reduce=event.matches;if(ready&&active===2)chapter(2);});
     map.on('remove',stopRoute);
     map.once('load',async()=>{
       try {
-        const urls=['data/processed/map/nyc_basemap.geojson','data/processed/map/soho_streets.geojson','data/processed/map/lomex_schematic.geojson'];
+        const urls=['data/processed/map/nyc_basemap.geojson','data/processed/map/manhattan_streets.geojson','data/processed/map/lomex_schematic.geojson'];
         const [base,streets,lomex]=await Promise.all(urls.map(async url=>{const r=await fetch(url);if(!r.ok)throw Error(`Missing map source ${url}`);return r.json();}));
         map.addSource('basemap',{type:'geojson',data:base,attribution:'NYC geography · source: GIS_NEA / NYC DCP / OSM'});
         map.addLayer({id:'borough-land',type:'fill',source:'basemap',filter:['==',['get','kind'],'borough'],paint:{'fill-color':'#ffffff','fill-opacity':1}});
         map.addLayer({id:'water',type:'fill',source:'basemap',filter:['==',['get','kind'],'water'],paint:{'fill-color':'#eceeed','fill-opacity':1}});
         map.addLayer({id:'borough-lines',type:'line',source:'basemap',filter:['==',['get','kind'],'borough'],paint:{'line-color':'#a6aaa8','line-width':1}});
-        map.addSource('streets',{type:'geojson',data:streets,attribution:'© OpenStreetMap contributors'});
+        map.addSource('streets',{type:'geojson',data:streets,attribution:'NYC DCP LION · current street centerlines'});
         map.addLayer({id:'soho-streets',type:'line',source:'streets',minzoom:12,paint:{'line-color':'#cdcfcc','line-width':['interpolate',['linear'],['zoom'],12,.5,16,2]}});
+        for(const name of ['WEST 21 STREET','WEST 22 STREET','WEST 23 STREET','WEST 25 STREET','WEST 27 STREET','10 AVENUE','11 AVENUE']){
+          const candidates=streets.features.filter(f=>f.properties.Street===name);
+          const selected=candidates.map(f=>{const c=f.geometry.type==='MultiLineString'?f.geometry.coordinates[0]:f.geometry.coordinates;const a=c[Math.floor(c.length/2)];return a;}).filter(a=>a[1]>40.741&&a[1]<40.752&&a[0]>-74.01&&a[0]<-73.995).sort((a,b)=>Math.abs(a[0]+74.003)+Math.abs(a[1]-40.746)-Math.abs(b[0]+74.003)-Math.abs(b[1]-40.746));
+          if(selected[0]){const el=document.createElement('span');el.className='geo-street chelsea-street';el.textContent=name.replace(' STREET',' ST').replace(' AVENUE',' AVE');el.hidden=true;chelseaStreets.push(new MapLibrary.Marker({element:el}).setLngLat(selected[0]).addTo(map));}
+        }
         routeCoordinates=lomex.geometry.coordinates;
         cumulative=[0];for(let i=1;i<routeCoordinates.length;i++){
           const a=routeCoordinates[i-1],b=routeCoordinates[i];

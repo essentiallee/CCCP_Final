@@ -1,0 +1,42 @@
+{
+  "result": {
+    "input": {
+      "address": {
+        "address": "112 Greene Street, New York, NY"
+      },
+      "benchmark": {
+        "isDefault": true,
+        "benchmarkDescription": "Public Address Ranges - Current Benchmark",
+        "id": "4",
+        "benchmarkName": "Public_AR_Current"
+      }
+    },
+    "addressMatches": [
+      {
+        "tigerLine": {
+          "side": "R",
+          "tigerLineId": "59661997"
+        },
+        "coordinates": {
+          "x": -73.999598622156,
+          "y": 40.724600509949
+        },
+        "addressComponents": {
+          "zip": "10012",
+          "streetName": "GREENE",
+          "preType": "",
+          "city": "NEW YORK",
+          "preDirection": "",
+          "suffixDirection": "",
+          "fromAddress": "88",
+          "state": "NY",
+          "suffixType": "ST",
+          "toAddress": "122",
+          "suffixQualifier": "",
+          "preQualifier": ""
+        },
+        "matchedAddress": "112 GREENE ST, NEW YORK, NY, 10012"
+      }
+    ]
+  }
+}

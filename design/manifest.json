@@ -96,5 +96,49 @@
   "implementation_status": "Chapters 1\u20133 implemented in local static website; not published.",
   "website_entry": "index.html",
   "interactive_map_source": "https://github.com/essentiallee/GIS_NEA",
-  "map_module": "src/interactive-map.js"
+  "map_module": "src/interactive-map.js",
+  "workflow_revision": {
+    "rail": "25px grey dots with a center line; active chapter uses the workflow palette",
+    "chapter5_data": "50:792",
+    "chapter5_data_end": "57:951",
+    "chapter7_end": "57:871",
+    "migration_seconds": 2.6,
+    "historic_venue_rows": 24,
+    "geocoded_venues": 20,
+    "unique_historic_points": 17,
+    "migration_cases": 2,
+    "street_provider": "NYC DCP LION",
+    "street_segments": 5461,
+    "nea_years": [
+      2022,
+      2023,
+      2024,
+      2025
+    ]
+  },
+  "sidebar_images": {
+    "chapters": {
+      "4": [
+        "paula-cooper-soho-1968.jpg"
+      ],
+      "5": [
+        "paula-cooper-chelsea-2012.jpg"
+      ],
+      "6": [
+        "ibm-smartness-mandate-2008.png"
+      ],
+      "8": [
+        "scholz-own-this.png",
+        "srnicek-platform-capitalism.png"
+      ]
+    },
+    "placement": "Black narrative panel beneath chapter metrics; full images contained; chapter 8 side by side",
+    "figma_base_nodes": [
+      "64:929",
+      "64:932",
+      "64:935",
+      "64:938",
+      "64:939"
+    ]
+  }
 }

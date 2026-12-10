@@ -1,0 +1,34 @@
+{
+  "provenance": "Images supplied by the user; original bytes retained.",
+  "chapters": [
+    {
+      "chapter": 4,
+      "files": [
+        "paula-cooper-soho-1968.jpg"
+      ],
+      "caption": "Paula Cooper Gallery \u00b7 SoHo \u00b7 1968"
+    },
+    {
+      "chapter": 5,
+      "files": [
+        "paula-cooper-chelsea-2012.jpg"
+      ],
+      "caption": "Paula Cooper Gallery \u00b7 Chelsea exterior \u00b7 2012"
+    },
+    {
+      "chapter": 6,
+      "files": [
+        "ibm-smartness-mandate-2008.png"
+      ],
+      "caption": "IBM \u00b7 Smarter Planet advertisement \u00b7 2008"
+    },
+    {
+      "chapter": 8,
+      "files": [
+        "scholz-own-this.png",
+        "srnicek-platform-capitalism.png"
+      ],
+      "caption": "Scholz \u00b7 Own This! / Srnicek \u00b7 Platform Capitalism"
+    }
+  ]
+}

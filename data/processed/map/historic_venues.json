@@ -1,0 +1,430 @@
+{
+  "source": "Sasajima, PDF p. 6, Table 2",
+  "source_rows": 24,
+  "scope": "Selected historical locations across different dates; not all open simultaneously",
+  "accuracy": "US Census current street address-range interpolation; not rooftop or historical entrance survey",
+  "venues": [
+    {
+      "source_row": 1,
+      "name": "Richard Feigen Gallery",
+      "opening_year_as_published": "1965",
+      "coordinates": [
+        -73.99911958575,
+        40.725379666246
+      ],
+      "address": "141 Greene Street",
+      "geocoder_address": "141 Greene Street",
+      "source": "https://www.rauschenbergfoundation.org/sites/default/files/Hunter_finalRev.pdf",
+      "note": "Oral-history editorial note identifies 141 Greene; first season 1968, conflicting with Sasajima 1965. Opening date unresolved.",
+      "status": "geocoded",
+      "matched_address": "141 GREENE ST, NEW YORK, NY, 10012",
+      "tiger_line": {
+        "side": "L",
+        "tigerLineId": "59653747"
+      }
+    },
+    {
+      "source_row": 2,
+      "name": "Park Place Gallery",
+      "opening_year_as_published": "1965",
+      "coordinates": [
+        -73.998496462268,
+        40.728725573077
+      ],
+      "address": "542 West Broadway",
+      "geocoder_address": "542 LaGuardia Place",
+      "source": "https://www.aaa.si.edu/collections/park-place-gallery-art-research-inc-records-and-paula-cooper-gallery-records-13392",
+      "note": "1965\u20131967. Historic West Broadway segment renamed LaGuardia Place; modern alias used to geocode.",
+      "status": "geocoded",
+      "matched_address": "542 LAGUARDIA PL, NEW YORK, NY, 10012",
+      "tiger_line": {
+        "side": "L",
+        "tigerLineId": "59653741"
+      }
+    },
+    {
+      "source_row": 3,
+      "name": "Filmmakers Cinematheque",
+      "opening_year_as_published": "1967",
+      "coordinates": [
+        -74.001489833501,
+        40.723630796737
+      ],
+      "address": "80 Wooster Street",
+      "geocoder_address": "80 Wooster Street",
+      "source": "https://georgemaciunas.com/mr-fluxus/notes-on-soho-and-a-reminiscence-by-hollis-melton/",
+      "note": "1967\u20131969 Cinematheque address; a roving program, not its only address.",
+      "status": "geocoded",
+      "matched_address": "80 WOOSTER ST, NEW YORK, NY, 10012",
+      "tiger_line": {
+        "side": "R",
+        "tigerLineId": "642471741"
+      }
+    },
+    {
+      "source_row": 4,
+      "name": "Paula Cooper Gallery",
+      "opening_year_as_published": "1968",
+      "coordinates": [
+        -73.998780126956,
+        40.724660122756
+      ],
+      "address": "96 Prince Street",
+      "geocoder_address": "96 Prince Street",
+      "source": "https://www.si.edu/spotlight/paula-cooper",
+      "note": "1968\u20131973 first gallery. Later migration begins at 155 Wooster, not here.",
+      "status": "geocoded",
+      "matched_address": "96 PRINCE ST, NEW YORK, NY, 10012",
+      "tiger_line": {
+        "side": "L",
+        "tigerLineId": "59653749"
+      }
+    },
+    {
+      "source_row": 5,
+      "name": "10 Down Town",
+      "opening_year_as_published": "1968",
+      "coordinates": null,
+      "status": "distributed-program",
+      "address": "",
+      "source": "https://whitecolumns.org/exhibitions/ten-downtown-ten-years/",
+      "note": "Open-studio program across multiple artists spaces. No single gallery pin assigned."
+    },
+    {
+      "source_row": 6,
+      "name": "O.K. Harris Gallery",
+      "opening_year_as_published": "1969",
+      "coordinates": [
+        -74.000460047243,
+        40.726184978062
+      ],
+      "address": "465 West Broadway",
+      "geocoder_address": "465 West Broadway",
+      "source": "https://www.donahn.org/art-two-shows-south-of-houston-st/",
+      "note": "September 30, 1972 review; later historical site, not claimed to be opening site.",
+      "status": "geocoded",
+      "matched_address": "465 W BROADWAY, NEW YORK, NY, 10012",
+      "tiger_line": {
+        "side": "R",
+        "tigerLineId": "59660271"
+      }
+    },
+    {
+      "source_row": 7,
+      "name": "Max Hutchinson Gallery",
+      "opening_year_as_published": "1969",
+      "coordinates": [
+        -73.999277482483,
+        40.725193532354
+      ],
+      "address": "127 Greene Street",
+      "geocoder_address": "127 Greene Street",
+      "source": "https://avalancheindex.org/listing-max-hutchinson-gallery/",
+      "note": "Fall 1970 advertisement. Sources disagree about 1968/1969 opening year.",
+      "status": "geocoded",
+      "matched_address": "127 GREENE ST, NEW YORK, NY, 10012",
+      "tiger_line": {
+        "side": "L",
+        "tigerLineId": "59653747"
+      }
+    },
+    {
+      "source_row": 8,
+      "name": "98 Green Street",
+      "opening_year_as_published": "1969",
+      "coordinates": [
+        -73.999985940557,
+        40.724140813536
+      ],
+      "address": "98 Greene Street",
+      "geocoder_address": "98 Greene Street",
+      "source": "https://www.aaa.si.edu/collections/holly-solomon-gallery-records-15859/series-11",
+      "note": "1969\u20131973; normalize Green to Greene.",
+      "status": "geocoded",
+      "matched_address": "98 GREENE ST, NEW YORK, NY, 10012",
+      "tiger_line": {
+        "side": "R",
+        "tigerLineId": "59661997"
+      }
+    },
+    {
+      "source_row": 9,
+      "name": "Reese Palley Gallery",
+      "opening_year_as_published": "1970",
+      "coordinates": [
+        -73.998031311784,
+        40.724425744422
+      ],
+      "address": "93 Prince Street",
+      "geocoder_address": "93 Prince Street",
+      "source": "https://www.abebooks.com/art-prints/Vincent-Longo-1970-Vintage-Reese-Palley/30792848275/bd",
+      "note": "1970 exhibition invitation, as described by archive dealer. Document description, not a new survey.",
+      "status": "geocoded",
+      "matched_address": "93 PRINCE ST, NEW YORK, NY, 10012",
+      "tiger_line": {
+        "side": "R",
+        "tigerLineId": "59653750"
+      }
+    },
+    {
+      "source_row": 10,
+      "name": "Sonraed Gallery",
+      "opening_year_as_published": "1970",
+      "coordinates": [
+        -73.998496462268,
+        40.728725573077
+      ],
+      "address": "542 LaGuardia Place",
+      "geocoder_address": "542 LaGuardia Place",
+      "source": "https://rhinohornartists.wordpress.com/tag/peter-dean/page/2/",
+      "note": "May 27, 1970 opening, supported by archived exhibition materials.",
+      "status": "geocoded",
+      "matched_address": "542 LAGUARDIA PL, NEW YORK, NY, 10012",
+      "tiger_line": {
+        "side": "L",
+        "tigerLineId": "59653741"
+      }
+    },
+    {
+      "source_row": 11,
+      "name": "Flatsfixed Gallery",
+      "opening_year_as_published": "1970",
+      "coordinates": [
+        -74.000660152048,
+        40.725948203311
+      ],
+      "address": "453 West Broadway",
+      "geocoder_address": "453 West Broadway",
+      "source": "https://teses.usp.br/teses/disponiveis/102/102132/tde-01092021-105431/publico/DissCorrigidaGuilhermeCuoghi.pdf",
+      "note": "May 11, 1970 New York Times photo caption reproduced on PDF p. 51.",
+      "status": "geocoded",
+      "matched_address": "453 W BROADWAY, NEW YORK, NY, 10012",
+      "tiger_line": {
+        "side": "R",
+        "tigerLineId": "59660271"
+      }
+    },
+    {
+      "source_row": 12,
+      "name": "Prince Street Gallery",
+      "opening_year_as_published": "1970",
+      "coordinates": [
+        -73.999232534344,
+        40.72488393149
+      ],
+      "address": "106 Prince Street",
+      "geocoder_address": "106 Prince Street",
+      "source": "https://princestreetgallery.com/wp-content/uploads/pdf/40thAnniversaryPSG_exhibitionCatalog.pdf",
+      "note": "1971 exhibition poster, PDF p. 7. Not presumed to be the immediate pre-Chelsea address.",
+      "status": "geocoded",
+      "matched_address": "106 PRINCE ST, NEW YORK, NY, 10012",
+      "tiger_line": {
+        "side": "L",
+        "tigerLineId": "59653749"
+      }
+    },
+    {
+      "source_row": 13,
+      "name": "Hundred Acres Gallery",
+      "opening_year_as_published": "1970",
+      "coordinates": [
+        -74.000861644634,
+        40.725922254638
+      ],
+      "address": "456 West Broadway",
+      "geocoder_address": "456 West Broadway",
+      "source": "https://archive.studiointernational.com/SI1972/december/files/basic-html/page61.html",
+      "note": "December 1972 contemporary directory. Distinguish West Broadway from Broadway.",
+      "status": "geocoded",
+      "matched_address": "456 W BROADWAY, NEW YORK, NY, 10012",
+      "tiger_line": {
+        "side": "L",
+        "tigerLineId": "59660271"
+      }
+    },
+    {
+      "source_row": 14,
+      "name": "112 Greene Street",
+      "opening_year_as_published": "1970",
+      "coordinates": [
+        -73.999598622156,
+        40.724600509949
+      ],
+      "address": "112 Greene Street",
+      "geocoder_address": "112 Greene Street",
+      "source": "https://whitecolumns.org/exhibitions/inaugural-group-show/",
+      "note": "October\u2013November 1970 inaugural show.",
+      "status": "geocoded",
+      "matched_address": "112 GREENE ST, NEW YORK, NY, 10012",
+      "tiger_line": {
+        "side": "R",
+        "tigerLineId": "59661997"
+      }
+    },
+    {
+      "source_row": 15,
+      "name": "Leo Castelli Gallery",
+      "opening_year_as_published": "1971",
+      "coordinates": [
+        -74.00163798216,
+        40.725006049019
+      ],
+      "address": "420 West Broadway",
+      "geocoder_address": "420 West Broadway",
+      "source": "https://www.castelligallery.com/exhibitions/past/all/1971-1969",
+      "note": "September 25\u2013October 9, 1971 exhibition archive.",
+      "status": "geocoded",
+      "matched_address": "420 W BROADWAY, NEW YORK, NY, 10012",
+      "tiger_line": {
+        "side": "L",
+        "tigerLineId": "59660280"
+      }
+    },
+    {
+      "source_row": 16,
+      "name": "Sonnabend Gallery",
+      "opening_year_as_published": "1971",
+      "coordinates": [
+        -74.00163798216,
+        40.725006049019
+      ],
+      "address": "420 West Broadway",
+      "geocoder_address": "420 West Broadway",
+      "source": "https://www.sonnabendcollectionfoundation.org/about-who-we-are",
+      "note": "1971 SoHo location; documented Chelsea move in 2000.",
+      "status": "geocoded",
+      "matched_address": "420 W BROADWAY, NEW YORK, NY, 10012",
+      "tiger_line": {
+        "side": "L",
+        "tigerLineId": "59660280"
+      }
+    },
+    {
+      "source_row": 17,
+      "name": "John Weber Gallery",
+      "opening_year_as_published": "1971",
+      "coordinates": [
+        -74.00163798216,
+        40.725006049019
+      ],
+      "address": "420 West Broadway",
+      "geocoder_address": "420 West Broadway",
+      "source": "https://www.arengario.it/opera/structures-wall-drawings-sol-lewitt/",
+      "note": "September 25, 1971 invitation.",
+      "status": "geocoded",
+      "matched_address": "420 W BROADWAY, NEW YORK, NY, 10012",
+      "tiger_line": {
+        "side": "L",
+        "tigerLineId": "59660280"
+      }
+    },
+    {
+      "source_row": 18,
+      "name": "FOOD",
+      "opening_year_as_published": "1971",
+      "coordinates": [
+        -74.0001233434,
+        40.725461224431
+      ],
+      "address": "127 Prince Street",
+      "geocoder_address": "127 Prince Street",
+      "source": "https://gallery400.uic.edu/wp-content/uploads/2021/01/FOOD_compressed.pdf",
+      "note": "FOOD exhibition catalogue: restaurant and artist social infrastructure, not a commercial gallery.",
+      "status": "geocoded",
+      "matched_address": "127 PRINCE ST, NEW YORK, NY, 10012",
+      "tiger_line": {
+        "side": "R",
+        "tigerLineId": "59660281"
+      }
+    },
+    {
+      "source_row": 19,
+      "name": "In Circle",
+      "opening_year_as_published": "",
+      "coordinates": null,
+      "status": "unresolved",
+      "address": "",
+      "source": "Sasajima PDF p. 6 Table 2",
+      "note": "Venue identity and historical address not yet resolved. No pin assigned."
+    },
+    {
+      "source_row": 20,
+      "name": "Poster Originals LTD",
+      "opening_year_as_published": "",
+      "coordinates": [
+        -74.002574949039,
+        40.723897122216
+      ],
+      "address": "386 West Broadway",
+      "geocoder_address": "386 West Broadway",
+      "source": "https://marie-anne-kohl.de/",
+      "note": "Historical inventory lists Poster Originals / Mark LV at 386 West Broadway from 1970; secondary historical inventory.",
+      "status": "geocoded",
+      "matched_address": "386 W BROADWAY, NEW YORK, NY, 10012",
+      "tiger_line": {
+        "side": "L",
+        "tigerLineId": "59660278"
+      }
+    },
+    {
+      "source_row": 21,
+      "name": "Spectrum",
+      "opening_year_as_published": "",
+      "coordinates": null,
+      "address": "464 West Broadway",
+      "geocoder_address": "464 West Broadway",
+      "source": "https://transcription.si.edu/projects/aaa/41917/AAA-AAA_leocast_3182316/view",
+      "note": "Spectrum address appears in archival advertisement search; address accepted provisionally pending image-level confirmation.",
+      "status": "historical-date-review"
+    },
+    {
+      "source_row": 22,
+      "name": "Ward Nasse",
+      "opening_year_as_published": "",
+      "coordinates": null,
+      "address": "178 Prince Street",
+      "geocoder_address": "178 Prince Street",
+      "source": "https://www.theartistsgallerychelsea.org/p/contact.html",
+      "note": "Ward-Nasse historical address; not a documented relocation to Chelsea. Date of specific occupancy requires further confirmation.",
+      "status": "historical-date-review"
+    },
+    {
+      "source_row": 23,
+      "name": "55 Mercer Street",
+      "opening_year_as_published": "",
+      "coordinates": [
+        -74.000761494273,
+        40.7221657984
+      ],
+      "address": "55 Mercer Street",
+      "geocoder_address": "55 Mercer Street",
+      "source": "https://www.aaa.si.edu/collections/55-mercer-artists-inc-records-13656/historical-note",
+      "note": "Founded December 1969; third floor of 55 Mercer.",
+      "status": "geocoded",
+      "matched_address": "55 MERCER ST, NEW YORK, NY, 10013",
+      "tiger_line": {
+        "side": "L",
+        "tigerLineId": "59660297"
+      }
+    },
+    {
+      "source_row": 24,
+      "name": "Paley & Lowe Inc.",
+      "opening_year_as_published": "",
+      "coordinates": [
+        -74.001231435658,
+        40.72414866848
+      ],
+      "address": "59 Wooster Street",
+      "geocoder_address": "59 Wooster Street",
+      "source": "https://www.donahn.org/art-two-shows-south-of-houston-st/",
+      "note": "September 30, 1972 contemporary review reproduced by artist archive.",
+      "status": "geocoded",
+      "matched_address": "59 WOOSTER ST, NEW YORK, NY, 10012",
+      "tiger_line": {
+        "side": "L",
+        "tigerLineId": "642471741"
+      }
+    }
+  ]
+}

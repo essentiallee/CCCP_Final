@@ -1,0 +1,26 @@
+{
+  "source": "https://github.com/essentiallee/GIS_NEA/blob/main/data/scenario.json",
+  "scope": "Observed signed net obligations, not modeled support",
+  "years": [
+    {
+      "fiscal_year": 2022,
+      "net_cents": 2128694252,
+      "net_usd": 21286942.52
+    },
+    {
+      "fiscal_year": 2023,
+      "net_cents": 1452595732,
+      "net_usd": 14525957.32
+    },
+    {
+      "fiscal_year": 2024,
+      "net_cents": 1541534831,
+      "net_usd": 15415348.31
+    },
+    {
+      "fiscal_year": 2025,
+      "net_cents": 646544437,
+      "net_usd": 6465444.37
+    }
+  ]
+}

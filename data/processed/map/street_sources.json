@@ -1,0 +1,15 @@
+{
+  "source": "https://services5.arcgis.com/GfwWNkhOj9bNBqoJ/ArcGIS/rest/services/LION/FeatureServer/0/query",
+  "provider": "NYC DCP LION",
+  "crs": "EPSG:4326",
+  "extent": [
+    -74.02,
+    40.71,
+    -73.985,
+    40.755
+  ],
+  "records_downloaded": 6972,
+  "street_segments": 5461,
+  "pagination_complete": true,
+  "historical": false
+}

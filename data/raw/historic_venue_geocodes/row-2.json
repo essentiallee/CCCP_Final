@@ -1,0 +1,42 @@
+{
+  "result": {
+    "input": {
+      "address": {
+        "address": "542 LaGuardia Place, New York, NY"
+      },
+      "benchmark": {
+        "isDefault": true,
+        "benchmarkDescription": "Public Address Ranges - Current Benchmark",
+        "id": "4",
+        "benchmarkName": "Public_AR_Current"
+      }
+    },
+    "addressMatches": [
+      {
+        "tigerLine": {
+          "side": "L",
+          "tigerLineId": "59653741"
+        },
+        "coordinates": {
+          "x": -73.998496462268,
+          "y": 40.728725573077
+        },
+        "addressComponents": {
+          "zip": "10012",
+          "streetName": "LAGUARDIA",
+          "preType": "",
+          "city": "NEW YORK",
+          "preDirection": "",
+          "suffixDirection": "",
+          "fromAddress": "520",
+          "state": "NY",
+          "suffixType": "PL",
+          "toAddress": "564",
+          "suffixQualifier": "",
+          "preQualifier": ""
+        },
+        "matchedAddress": "542 LAGUARDIA PL, NEW YORK, NY, 10012"
+      }
+    ]
+  }
+}

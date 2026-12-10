@@ -85,6 +85,42 @@
         "cwd": "${workspaceFolder}"
       },
       "problemMatcher": []
+    },
+    {
+      "label": "Geocode historical venues",
+      "type": "shell",
+      "command": "python3",
+      "args": [
+        "analysis/geocode_historic_venues.py"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Refresh SoHo\u2013Chelsea street detail",
+      "type": "shell",
+      "command": "python3",
+      "args": [
+        "analysis/prepare_manhattan_streets.py"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Process presentation evidence",
+      "type": "shell",
+      "command": "python3",
+      "args": [
+        "analysis/process_presentation_data.py"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
     }
   ]
 }

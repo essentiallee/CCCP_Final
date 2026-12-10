@@ -1,0 +1,42 @@
+{
+  "result": {
+    "input": {
+      "address": {
+        "address": "465 West Broadway, New York, NY"
+      },
+      "benchmark": {
+        "isDefault": true,
+        "benchmarkDescription": "Public Address Ranges - Current Benchmark",
+        "id": "4",
+        "benchmarkName": "Public_AR_Current"
+      }
+    },
+    "addressMatches": [
+      {
+        "tigerLine": {
+          "side": "R",
+          "tigerLineId": "59660271"
+        },
+        "coordinates": {
+          "x": -74.000460047243,
+          "y": 40.726184978062
+        },
+        "addressComponents": {
+          "zip": "10012",
+          "streetName": "BROADWAY",
+          "preType": "",
+          "city": "NEW YORK",
+          "preDirection": "W",
+          "suffixDirection": "",
+          "fromAddress": "445",
+          "state": "NY",
+          "suffixType": "",
+          "toAddress": "499",
+          "suffixQualifier": "",
+          "preQualifier": ""
+        },
+        "matchedAddress": "465 W BROADWAY, NEW YORK, NY, 10012"
+      }
+    ]
+  }
+}

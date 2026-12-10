@@ -115,3 +115,31 @@ Historical evidence confirms the addresses and dates independently of geocoding.
 
 `src/chapter-views.js` defines the editable chapter layouts; chapter 7 reads the
 processed market and NEA evidence from `data/processed/presentation/`.
+
+### Workflow and motion revision
+
+- Navigation follows `00 — Workflow`: 25px grey dots, a central grey rail,
+  and the current chapter highlighted in the original palette order.
+- `analysis/prepare_manhattan_streets.py` downloads paginated NYC DCP LION
+  centerlines covering SoHo and Chelsea. All 6,972 records were retrieved;
+  5,461 street segments are exported with names. The upstream `maps/nyc.yaml`
+  in GIS_NEA contains NTA boundaries and DCLA directory points, not a detailed
+  street basemap. Current centerlines provide geographic context, not historical
+  street or building conditions.
+- `analysis/geocode_historic_venues.py` audits all 24 Sasajima rows. Twenty
+  sourced historical addresses are geocoded into 17 unique point locations.
+  Park Place and Sonraed share an address in different periods; three galleries
+  share 420 West Broadway. Pins are not displaced to avoid overlap. Click a
+  grouped pin to see all identities. Opening dates and address dates may differ;
+  the map is explicitly a multi-date inventory.
+- Four entries are not pinned: Ten Downtown was a distributed open-studio
+  program; In Circle remains unresolved; Spectrum and Ward Nasse need further
+  address-date verification. They remain in the evidence table. The export
+  `data/processed/SoHo_Early_Venues_Geocoded_Register.csv` preserves the audit.
+- Chapter 5 runs a 2.6-second sequence with an explicit historical time jump.
+  Only Paula Cooper and Sonnabend have verified origin/destination pairs here.
+  The new data link opens the rent comparison and full 24-row register.
+- Market and rent bars animate on entry (0.8 seconds). NEA bars now cover
+  FY2022–2025, derived from observed signed integer-cent `annual` fields in
+  GIS_NEA's export, not from the reserve scenario's modeled support values.
+  FY2024 and FY2025 reconcile exactly with the original funding totals.

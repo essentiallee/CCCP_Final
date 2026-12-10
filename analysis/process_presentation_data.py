@@ -37,6 +37,15 @@ def main():
     with (ROOT / 'data/raw/art_market_presentation.csv').open(newline='') as handle:
         market = list(csv.DictReader(handle))
     (OUT / 'art_market.json').write_text(json.dumps(market, indent=2) + '\n')
+    annual_source = json.loads((ROOT / 'data/raw/gis_nea_annual_cents.json').read_text())
+    years = []
+    for year in range(2022, 2026):
+        cents = sum(r['annual_cents'].get(str(year), 0) for r in annual_source['recipients'])
+        years.append(dict(fiscal_year=year, net_cents=cents, net_usd=cents / 100))
+    assert Decimal(str(years[2]['net_usd'])) == totals['2024']
+    assert Decimal(str(years[3]['net_usd'])) == totals['2025']
+    (OUT / 'nea_annual.json').write_text(json.dumps(dict(source=annual_source['source'],
+        scope='Observed signed net obligations, not modeled support', years=years), indent=2) + '\n')
     print(json.dumps(output, indent=2))
     print(f'{len(market)} report observations written to {OUT}')
 
